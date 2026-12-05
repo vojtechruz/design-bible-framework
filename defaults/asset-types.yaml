@@ -1,0 +1,89 @@
+# Default asset types. A bible inherits a type by name in its tokens.yaml and overrides fields.
+# Sizes are generation sizes for gpt-image models (1024x1024, 1536x1024, 1024x1536); the game
+# downsizes at build time. `composition` is prompt text appended after the subject.
+
+portrait:
+  purpose: character or NPC face for lists, dialogue and the party panel
+  size: 1024x1024
+  aspect: "1:1"
+  background: flat          # flat colour from tokens (same for every portrait) | transparent
+  composition: "bust, three-quarter view, eye level, subject centred with margin, no hands"
+  display_sizes: [48, 96, 256]
+  variants_per_subject: 1
+  forbid: [text, frames, multiple people, props covering the face]
+  folder: assets/portraits
+  name: "portrait-<subject>.png"
+
+item:
+  purpose: inventory and loot objects
+  size: 1024x1024
+  aspect: "1:1"
+  background: transparent
+  composition: "single object centred, slight three-quarter top-down view, no hands, no scene, generous margin"
+  display_sizes: [32, 64, 128]
+  forbid: [text, hands, shadows on ground unless the bible says so]
+  folder: assets/items
+  name: "item-<subject>.png"
+
+location:
+  purpose: establishing shot for a place, room or scene
+  size: 1536x1024
+  aspect: "3:2"
+  background: scene
+  composition: "wide establishing shot, horizon at one third, no characters unless stated"
+  display_sizes: [480, 960, 1536]
+  forbid: [text, UI elements, borders]
+  folder: assets/locations
+  name: "location-<subject>.png"
+
+map:
+  purpose: overworld or region map, or a map tile
+  size: 1536x1024
+  aspect: "3:2"
+  background: scene
+  composition: "top-down or oblique map view, consistent scale, no labels"
+  forbid: [text, compass with letters, legends]
+  folder: assets/maps
+  name: "map-<subject>.png"
+
+enemy:
+  purpose: creature or opponent shown in combat and bestiary
+  size: 1024x1024
+  aspect: "1:1"
+  background: transparent
+  composition: "full body, three-quarter view, readable silhouette, facing left, generous margin"
+  display_sizes: [64, 128, 384]
+  forbid: [text, scenery, multiple creatures]
+  folder: assets/enemies
+  name: "enemy-<subject>.png"
+
+icon:
+  purpose: stat, status, skill, item category, map marker or action icon
+  size: 1024x1024
+  aspect: "1:1"
+  background: transparent
+  composition: "flat symbolic icon, bold silhouette, max three colours, centred, no background, no frame"
+  display_sizes: [16, 24, 32]
+  sheet: true               # may be generated as a grid and cut; see 04-iconography
+  forbid: [text, gradients unless the bible says so, perspective]
+  folder: assets/icons
+  name: "icon-<family>-<subject>.png"
+
+ui_frame:
+  purpose: panel frames, borders, dividers, button skins
+  size: 1024x1024
+  aspect: "1:1"
+  background: transparent
+  composition: "ornamental frame element on transparent background, seamless where tiled, no content inside"
+  forbid: [text, illustrations inside the frame]
+  folder: assets/ui
+  name: "ui-<element>.png"
+
+ui_mock:
+  purpose: reference image of a whole screen used for calibration and canon/ui, never shipped
+  size: 1536x1024
+  aspect: "3:2"
+  background: scene
+  composition: "full game screen mock, skeleton zones visible"
+  folder: docs/design-bible/canon/ui
+  name: "ui-mock-<screen>.png"
