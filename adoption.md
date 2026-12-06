@@ -10,7 +10,7 @@ has not looked), `origin` (the game that brought the topic in).
 
 | Game | Repo | Bible path | framework_version | Bible status |
 | --- | --- | --- | --- | --- |
-| rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` (engine layer) + `docs/design-bible/universes/<id>/` (one skin per universe: lovecraft, drift) | 0.3.0 | draft (adopted 2026-12-06; engine UX chapters and both universe skins in progress) |
+| rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` (engine layer) + `docs/design-bible/universes/<id>/` (one skin per universe: lovecraft, drift) | 0.3.0 | calibrated (adopted 2026-12-06; engine layer decided, lovecraft and drift skins calibrated the same day; audio decided on paper, audio calibration deferred) |
 | northward | `C:\projects\northward` | `docs/design-bible/` | 0.3.0 | calibrated (round 1, 2026-12-06; audio deferred) |
 | drd-game | `C:\projects\drd-game` | `docs/design-bible/` | 0.3.0 | calibrated (round 1, 2026-12-06; audio deferred) |
 
