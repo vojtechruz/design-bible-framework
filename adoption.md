@@ -11,7 +11,7 @@ has not looked), `origin` (the game that brought the topic in).
 | Game | Repo | Bible path | framework_version | Bible status |
 | --- | --- | --- | --- | --- |
 | rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` | not adopted yet | — |
-| northward | `C:\projects\northward` | `docs/design-bible/` | not adopted yet | — |
+| northward | `C:\projects\northward` | `docs/design-bible/` | 0.3.0 | draft (adopted 2026-12-06; calibration round 1 in progress; audio deferred) |
 | drd-game | `C:\projects\drd-game` | `docs/design-bible/` | 0.3.0 | calibrated (round 1, 2026-12-06; audio deferred) |
 
 ## Topics added after 0.1.0
