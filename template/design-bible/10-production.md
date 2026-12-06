@@ -8,6 +8,12 @@ How images get made, recorded, named, stored and accepted.
 - **Style block**: `style-block.md` holds the prompt text that every generation call gets via
   `--style-file`. It is derived from 01 and 02 and changes only when they do. Record the date
   of each change in its header.
+- **Per-type style exceptions**: when one asset type needs a different technique from the rest
+  (icons as line art under painted illustrations, map tiles as flat vector), declare it as an
+  `EXCEPTION for <type>` sentence *inside* the one style block instead of a second style file:
+  one source of truth, one `--style-file`, and the record still quotes the whole block. The
+  exception names the trigger (what counts as that type in a subject prompt), the technique,
+  and what it shares with the main style (palette, light side). Calibrate it in the same round.
 - **Prompt template**: how a subject prompt is written (subject, composition, background, the
   "no text" line, asset-type constraints). Keep subject prompts in the `.gen.json` record, not
   in separate files.

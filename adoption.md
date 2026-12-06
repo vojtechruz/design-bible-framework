@@ -12,7 +12,7 @@ has not looked), `origin` (the game that brought the topic in).
 | --- | --- | --- | --- | --- |
 | rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` | not adopted yet | — |
 | northward | `C:\projects\northward` | `docs/design-bible/` | not adopted yet | — |
-| drd-game | `C:\projects\drd-game` | `docs/design-bible/` | 0.2.0 | calibrated (round 1, 2026-12-06; audio deferred) |
+| drd-game | `C:\projects\drd-game` | `docs/design-bible/` | 0.3.0 | calibrated (round 1, 2026-12-06; audio deferred) |
 
 ## Topics added after 0.1.0
 
@@ -34,3 +34,4 @@ Topics in 0.1.0 are covered by the bible's own topic list. Every later topic get
 | A12 | 0.2.0 | framework (author request) | pending | pending | adopted (deferred) |
 | A13 | 0.2.0 | framework (author request) | pending | pending | adopted (deferred) |
 | A14 | 0.2.0 | framework (author request) | pending | pending | adopted (deferred) |
+| P11 | 0.3.0 | drd-game (icons as ink line under gouache) | pending | pending | origin, adopted |

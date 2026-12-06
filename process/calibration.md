@@ -6,7 +6,9 @@ afterwards produces a bible nobody follows.
 ## Round
 
 1. **Hypothesis** (half a page): mood words, stylization level, rendering technique guess,
-   palette guess with hex values, light. Write it as a draft style block.
+   palette guess with hex values, light. Write it as a draft style block; if one asset type
+   needs another technique, put it in the same block as an `EXCEPTION for <type>` sentence
+   (10) and include that type in the test set.
 2. **Test set**: the same subjects for every candidate style, covering the asset types the
    game needs. Default set, adjust to the game:
    - one portrait (a named character),

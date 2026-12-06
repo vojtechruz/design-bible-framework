@@ -91,3 +91,4 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] P08 Allowed post-processing (10)
 - [ ] P09 Calibration round done and documented (process/calibration.md)
 - [ ] P10 `framework_version` recorded; adoption.md row exists
+- [ ] P11 Per-type style exceptions declared inside the style block, or none (10)

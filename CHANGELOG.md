@@ -3,6 +3,18 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.3.0 — 2026-12-06
+
+Per-type style exceptions inside the style block (origin: drd-game calibration, where icons are
+pen-and-ink under gouache illustrations and one `EXCEPTION for icons` sentence held in round 1).
+
+- Topic P11 in `checklists/topics.md`; *Decide* bullet in template `10-production.md`; optional
+  exception sentence in template `style-block.md`; note in template `04-iconography.md` and in
+  `process/calibration.md`.
+- No tool change: `generate.py` already prepends the whole block, so the record quotes the
+  exception too.
+- `adoption.md`: P11 origin drd-game (adopted), pending for rpg-engine and northward.
+
 ## 0.2.0 — 2026-12-06
 
 Audio joins the bible: music, ambience, sound effects, UI sounds, voice and mix.

@@ -12,7 +12,9 @@ the markers is for humans. Derived from chapters 01 and 02; change it only when 
 <game name> illustration style. <Rendering technique sentence: medium, line, shading, texture.>
 <Stylization sentence: proportions, detail density.> <Light sentence: key light, time of day,
 contrast, atmosphere.> Palette: <role: hex, role: hex, …>; saturation never above <n>% except
-<exception>. <Materials sentence if relevant.> Absolutely NO text, letters, numbers, logos,
+<exception>. <Materials sentence if relevant.> <Optional, see 10: EXCEPTION for <asset type>: when the
+subject is <trigger>, draw it instead as <technique>, keeping <what it shares: palette, light
+side>.> Absolutely NO text, letters, numbers, logos,
 watermarks or signatures anywhere in the image. Single subject unless stated otherwise.
 <!-- STYLE-END -->
 
