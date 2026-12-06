@@ -87,3 +87,73 @@ ui_mock:
   composition: "full game screen mock, skeleton zones visible"
   folder: docs/design-bible/canon/ui
   name: "ui-mock-<screen>.png"
+
+# --- Audio types (chapter 11). `length_s` is a range; `loudness_lufs` is the integrated target.
+# Formats are delivery formats for the web; the generator's native output is kept in the record.
+
+music_track:
+  purpose: music cue for one game state (menu, exploration, combat, …)
+  formats: [ogg, m4a]
+  length_s: [60, 180]
+  loop: true
+  loudness_lufs: -16
+  composition: "loopable, no vocals, resolves to the loop start without a seam"
+  forbid: [vocals, lyrics, speech, quoted existing motifs, sound effects baked in]
+  folder: assets/audio/music
+  name: "music-<state>[-<variant>].<format>"
+
+stinger:
+  purpose: short musical phrase for an event (victory, defeat, discovery, level up)
+  formats: [ogg, m4a]
+  length_s: [2, 6]
+  loop: false
+  loudness_lufs: -14
+  composition: "clear start and clear resolution, same instrumentation as the music identity"
+  forbid: [vocals, lyrics, speech]
+  folder: assets/audio/music
+  name: "stinger-<event>.<format>"
+
+ambience:
+  purpose: background bed for a location type, sits under the music
+  formats: [ogg, m4a]
+  length_s: [60, 120]
+  loop: true
+  loudness_lufs: -20
+  composition: "no melody, no rhythm, slow variation, loopable"
+  forbid: [music, speech, sudden loud events]
+  folder: assets/audio/ambience
+  name: "ambience-<location-type>.<format>"
+
+sfx:
+  purpose: sound of one action, object, creature or spell
+  formats: [ogg, m4a]
+  length_s: [0.1, 2]
+  loop: false
+  loudness_lufs: -14
+  variants_per_subject: 3     # rotated at runtime to avoid repetition
+  composition: "single event, dry or lightly placed, short tail, no music"
+  forbid: [music, speech, multiple events in one file]
+  folder: assets/audio/sfx
+  name: "sfx-<family>-<subject>[-<variant>].<format>"
+
+ui_sound:
+  purpose: interface feedback sound tied to a feedback level or semantic meaning
+  formats: [ogg, m4a]
+  length_s: [0.05, 0.5]
+  loop: false
+  loudness_lufs: -16
+  composition: "one short tone or gesture; pitch rises for positive and falls for negative; same family across all UI sounds"
+  forbid: [music, speech, long tails]
+  folder: assets/audio/ui
+  name: "ui-<feedback-or-meaning>.<format>"
+
+voice_line:
+  purpose: one spoken line of a narrator or character
+  formats: [ogg, m4a]
+  length_s: [0.5, 30]
+  loop: false
+  loudness_lufs: -12
+  composition: "plain delivery per the speaker's identity words, no music, no effects, room tone minimal"
+  forbid: [music, sound effects, imitation of a real person without consent]
+  folder: assets/audio/voice/<speaker>
+  name: "voice-<speaker>-<line-id>.<format>"

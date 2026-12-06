@@ -1,7 +1,7 @@
 # CLAUDE.md
 
-This repository is the **design-bible framework**: a template and method for the visual and
-UX bible of a game. It is not a game and holds no game-specific content. Three games adopt
+This repository is the **design-bible framework**: a template and method for the visual,
+UX and audio bible of a game. It is not a game and holds no game-specific content. Three games adopt
 it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward`, `drd-game`
 (all under `C:\projects\` on the author's main machine; see `adoption.md`).
 
@@ -16,7 +16,10 @@ it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward
 - A new topic enters the framework only through `process/propagation.md`: add it to the
   template chapter, to `checklists/topics.md`, to `CHANGELOG.md` under a new version, and to
   `adoption.md` with state *pending* for every game. Bump `VERSION`.
-- Default asset types live in `defaults/asset-types.yaml`. Bibles override, never fork.
+- Default asset types (images and audio) live in `defaults/asset-types.yaml`. Bibles override,
+  never fork.
+- Audio has no generator in `tools/` yet. Records for sounds follow `process/generation-record.md`
+  (audio section) and are written by the game's script or by hand; do not invent a tool.
 - `tools/generate.py` is stdlib-only and must run on Windows and Linux. It reads the API key
   from `OPENAI_API_KEY` or `<Dropbox>/.secrets/openai.json`; never print or copy the key.
 - Commit only when the author asks.
@@ -27,7 +30,8 @@ it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward
   generating any image or designing any screen.
 - Generate images with `docs/design-bible/framework/tools/generate.py` using the bible's
   `style-block.md` (`--style-file`) and canonical references from `canon/` (`--ref`). Keep the
-  `.gen.json` record next to the image and commit both.
+  `.gen.json` record next to the image and commit both. Sounds follow `11-audio.md`,
+  `audio-style-block.md` and the canon cue or voice sample of the same type; same record.
 - When a screen or feature needs a UI/UX pattern or an asset type the bible does not cover,
   do not improvise silently: decide it in the bible, and if the topic is generic, propose
   adding it to the framework and propagating it to the sister games (`process/propagation.md`).

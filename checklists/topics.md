@@ -62,6 +62,23 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] U26 Screen reader scope, alt text source (09)
 - [ ] U27 Motion language (09)
 
+## Audio
+
+- [ ] A01 Audio vision: role of sound, three mood words, silence policy (11)
+- [ ] A02 Legal: no existing compositions or motifs, no "in the style of", voice likeness consent, generator licence (11)
+- [ ] A03 Music identity: instrumentation, tempo, tonality, texture, production; family resemblance test for tracks (11)
+- [ ] A04 Music state map: states → cues, transitions, stingers (11)
+- [ ] A05 Loops, length, repetition and variation strategy (11)
+- [ ] A06 Ambience per location type and its relation to music (11)
+- [ ] A07 SFX families, material palette, variants per action (11)
+- [ ] A08 UI sounds as the audio twin of feedback levels and semantic meanings (02, 07, 11)
+- [ ] A09 Voice: narrator, NPC voice, source, voice identity per speaker, language, captions (11)
+- [ ] A10 Mix: loudness targets, ducking, channels, default volumes, mute memory (11)
+- [ ] A11 Platform: start after first gesture, formats, size budget, preload (11)
+- [ ] A12 Audio accessibility: visual twin for every informative cue, muted play possible (09, 11)
+- [ ] A13 Audio asset types, folders, naming, records, canon tracks and voice samples (03, 10, 11)
+- [ ] A14 Audio calibration round done and documented (process/calibration.md)
+
 ## Production
 
 - [ ] P01 Tool, model, licence, cost notes (10)

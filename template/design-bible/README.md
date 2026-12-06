@@ -1,6 +1,6 @@
 ---
 game: <game name>
-framework_version: 0.1.0
+framework_version: 0.2.0
 status: draft            # draft | calibrated | stable
 last_updated: YYYY-MM-DD
 ---
@@ -9,7 +9,8 @@ last_updated: YYYY-MM-DD
 
 One-paragraph summary of what the game is and what the player should feel. Everything in
 this folder follows the [design-bible-framework](framework/README.md); chapters are numbered
-and each has a prose half and a machine-readable half (`tokens.yaml`, `style-block.md`).
+and each has a prose half and a machine-readable half (`tokens.yaml`, `style-block.md`,
+`audio-style-block.md`).
 
 ## Chapters
 
@@ -26,6 +27,7 @@ and each has a prose half and a machine-readable half (`tokens.yaml`, `style-blo
 | 08 | [Input](08-input.md): keyboard, mouse, touch, drag and drop, focus | draft |
 | 09 | [Accessibility and motion](09-accessibility-motion.md) | draft |
 | 10 | [Production](10-production.md): prompts, records, naming, acceptance | draft |
+| 11 | [Audio](11-audio.md): music, ambience, sound effects, UI sounds, voice, mix | draft |
 
 ## Topic states
 
@@ -37,15 +39,17 @@ visual topic is decided and *stable* when every topic is.
 
 Canonical reference images live in [`canon/`](canon/README.md). An object that appears in more
 than one image has an entry there; new images of it are generated with its canon image as `--ref`.
+Audio winners and one voice sample per speaker live in `canon/audio/`.
 
 ## Text for the game's CLAUDE.md
 
 ```
 ## Design bible
 The visual and UX rules live in `docs/design-bible/` (framework: `docs/design-bible/framework`,
-a submodule). Read its README before generating images or designing screens. Generate images
+a submodule). Read its README before generating images or sounds or designing screens. Generate images
 with `docs/design-bible/framework/tools/generate.py --style-file docs/design-bible/style-block.md`
-plus `--ref` canon images; commit the image together with its `.gen.json`. A UI/UX pattern or
-asset type the bible does not cover is decided in the bible first; if it is generic, propose
+plus `--ref` canon images; commit the image together with its `.gen.json`. Audio follows
+`docs/design-bible/11-audio.md` and `audio-style-block.md`, with the same record. A UI/UX
+pattern or asset type the bible does not cover is decided in the bible first; if it is generic, propose
 it for the framework and the sister games (see `framework/process/propagation.md`).
 ```

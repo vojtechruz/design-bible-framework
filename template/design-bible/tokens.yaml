@@ -51,6 +51,9 @@ asset_types:
   location: { inherit: location }
   enemy: { inherit: enemy }
   icon_status: { inherit: icon }
+  music_track: { inherit: music_track }
+  sfx: { inherit: sfx }
+  ui_sound: { inherit: ui_sound }
 
 icons:
   families: [stat, status, skill, item_category, map_marker, ui]
@@ -99,9 +102,52 @@ motion:
   easing: ease-out
   reduced_motion: respect
 
+audio:
+  mood: ["<adjective>", "<adjective>", "<adjective>"]
+  music:
+    instruments: ["<instrument>", "<instrument>"]
+    never: ["<instrument or element that never plays>"]
+    tempo_bpm: [60, 90]
+    tonality: "<minor modal | major | atonal …>"
+    texture: "<solo | chamber | layered | orchestral>"
+    production: "<acoustic | electronic | hybrid>"
+    transition: crossfade          # cut | crossfade | end_of_phrase | layered
+    crossfade_ms: 2000
+    loop_max_min: 4                # minutes a loop may run before variation kicks in
+  states:                          # game state → cue id (null = silence by design)
+    menu: music-menu
+    exploration: music-exploration
+    tension: null
+    combat: music-combat
+    victory: stinger-victory
+    defeat: stinger-defeat
+  ui_sounds:                       # feedback level → sound id (null = silent)
+    info: null
+    success: ui-success
+    warning: ui-warning
+    error: ui-error
+    destructive_confirm: ui-warning
+  sfx_variants_per_action: 3
+  voice:
+    narrator: false
+    npc: none                      # none | barks | full
+    source: tts                    # recorded | tts | generated
+    captions: true
+  mix:
+    loudness_lufs: { music: -16, ambience: -20, sfx: -14, voice: -12 }
+    duck_music_under_voice_db: -8
+    channels: [master, music, ambience, effects, voice]
+    default_volume: { master: 0.8, music: 0.6, ambience: 0.6, effects: 0.8, voice: 1.0 }
+  platform:
+    formats: [ogg, m4a]
+    start_on: first_interaction
+    budget_mb: { per_track: 3, total: 40 }
+
 production:
   tool: openai-images-api
   model: gpt-image-2.5-sunburst
+  audio_tool: "<generator or library>"
+  audio_model: "<model or voice set>"
   folders:
     portrait: assets/portraits
     item: assets/items
@@ -109,4 +155,11 @@ production:
     enemy: assets/enemies
     icon: assets/icons
     ui: assets/ui
+    music_track: assets/audio/music
+    stinger: assets/audio/music
+    ambience: assets/audio/ambience
+    sfx: assets/audio/sfx
+    ui_sound: assets/audio/ui
+    voice_line: assets/audio/voice
   name_pattern: "<type>-<subject>[-<variant>].png"
+  audio_name_pattern: "<type>-<subject>[-<variant>].<format>"

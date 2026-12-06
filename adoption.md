@@ -20,3 +20,17 @@ Topics in 0.1.0 are covered by the bible's own topic list. Every later topic get
 
 | Topic ID | Added in | Origin | rpg-engine | northward | drd-game |
 | --- | --- | --- | --- | --- | --- |
+| A01 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A02 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A03 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A04 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A05 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A06 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A07 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A08 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A09 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A10 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A11 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A12 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A13 | 0.2.0 | framework (author request) | pending | pending | pending |
+| A14 | 0.2.0 | framework (author request) | pending | pending | pending |

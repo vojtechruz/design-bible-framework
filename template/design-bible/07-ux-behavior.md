@@ -11,7 +11,8 @@ place it is implemented.
 - **Default actions**: how the recommended action is marked; the rule that destructive actions
   are never the default; double confirmation only for irreversible loss.
 - **Feedback**: the hierarchy info / success / warning / error; channel for each (toast, inline,
-  banner, dialog, log); duration and whether it blocks; where the message log lives; sound yes/no.
+  banner, dialog, log); duration and whether it blocks; where the message log lives; which levels have a sound
+  (the sound itself is decided in 11).
 - **Input validation**: validate on change, on blur or on submit; how an invalid field looks;
   message wording pattern (what is wrong, what to do); whether invalid state blocks the
   primary action or explains on click.

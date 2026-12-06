@@ -12,6 +12,8 @@
 - **Screen readers**: how far the game goes (full support, menus only, none) and what that
   means for images (alt text source) and live regions (combat log).
 - **Timing**: anything timed (dialog auto-close, turn timers) can be extended or disabled.
+- **Audio independence**: no information is carried by sound alone; every informative cue
+  has a visual twin, voice has captions, and the game is fully playable muted (details in 11).
 - **Motion**: for now static imagery; still decide the motion language for UI (durations,
   easing, what animates: panels, hover, feedback, damage numbers) so later additions stay
   consistent.

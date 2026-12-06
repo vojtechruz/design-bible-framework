@@ -2,7 +2,9 @@
 
 Every image in the game belongs to exactly one asset type. Types are predefined in
 `framework/defaults/asset-types.yaml`; this chapter lists which ones the game uses and what it
-overrides.
+overrides. Audio asset types (`music_track`, `stinger`, `ambience`, `sfx`, `ui_sound`,
+`voice_line`) come from the same file; which of them the game uses is decided in 11 and
+listed under `asset_types` as well.
 
 ## Decide
 

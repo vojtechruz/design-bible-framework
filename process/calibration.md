@@ -33,3 +33,22 @@ afterwards produces a bible nobody follows.
 
 Re-run a reduced round (three subjects) whenever the style block changes, or before switching
 to a new model version. Compare against the current canon, not against memory.
+
+## Audio round
+
+Same shape as the image round, run once chapter 11 has a hypothesis (draft audio style block
+and a draft state map). Test set, adjust to the game:
+
+- one exploration cue and one combat cue (do they belong to the same game?),
+- one stinger (victory),
+- one ambience bed for the most common location type,
+- one SFX family sample (three variants of one action, e.g. a sword hit) and one UI sound
+  set (success, warning, error),
+- if the game has voice: one line per planned speaker type with two candidate voices each.
+
+Generate at the tool's cheapest setting, two variants each, into a scratch folder. Judge on a
+*listening sheet* (one page with players for all variants, played in the order of the state
+map): does the soundtrack sound like one game, does every cue read as its state without a
+label, do UI sounds sit under the music without fighting it, does the loop seam hold three
+times? Winners go to `canon/audio/` with their records; write 11 from the winners, finalise
+`audio-style-block.md` and the cast table, date them.

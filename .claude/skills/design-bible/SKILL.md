@@ -1,6 +1,6 @@
 ---
 name: design-bible
-description: Create, extend, audit or apply a game's design bible (visual style + UX rules) built on the design-bible-framework; generate game images in the bible's style with tools/generate.py and record them; propagate a new UI/UX pattern or asset type from one game to the framework and sister games. Use when the user asks for an art bible, style guide, design bible, UX rules, "jak má vypadat/chovat se UI", to calibrate a visual style, to generate a portrait/item/location/enemy/icon/UI asset for a game, to check an image against the bible, or when a screen or asset needs a pattern the bible does not cover.
+description: Create, extend, audit or apply a game's design bible (visual style + UX rules + audio direction) built on the design-bible-framework; generate game images in the bible's style with tools/generate.py and record them; decide or check music, sound effects and voice against chapter 11; propagate a new UI/UX pattern or asset type from one game to the framework and sister games. Use when the user asks for an art bible, style guide, design bible, UX rules, "jak má vypadat/chovat se UI", to calibrate a visual style, to generate a portrait/item/location/enemy/icon/UI asset for a game, to check an image or sound against the bible, to define the game's music/SFX/voice direction, or when a screen or asset needs a pattern the bible does not cover.
 ---
 
 # Design bible
@@ -19,7 +19,13 @@ submodule). A game's bible is `docs/design-bible/` in the game repo. Everything 
 3. **Generate an asset** → see below.
 4. **Audit a bible** → walk `checklists/topics.md`; every topic needs `decided` / `n/a` /
    `deferred` in the bible README. Report the gaps; do not fill them silently.
-5. **New need found while building a screen or asset** → `process/propagation.md`: decide it
+5. **Audio** → chapter `11-audio.md`: decide vision, music identity, state map, SFX families, UI
+   sounds, voice cast and mix in the bible (`tokens.yaml → audio`, `audio-style-block.md`);
+   run the audio round of `process/calibration.md` before producing cues; every produced sound
+   gets a `.gen.json` per the audio section of `process/generation-record.md` and is checked
+   against the audio section of `checklists/asset-acceptance.md`. The framework has no audio
+   generator; use the tool the bible names and record its parameters.
+6. **New need found while building a screen or asset** → `process/propagation.md`: decide it
    in this game's bible first; if generic, offer the framework change (template chapter,
    topics checklist, defaults, CHANGELOG + VERSION, adoption matrix) as a follow-up, and name
    the sister games it should bubble to. Never edit another game's bible from here.
@@ -56,5 +62,7 @@ submodule). A game's bible is `docs/design-bible/` in the game repo. Everything 
 - Framework prescribes structure, never style. When editing templates, keep wording neutral.
 - Each generation costs money: settle the prompt first, explore with `--quality medium`.
 - No text in images; no protected entities or signature designs; no "in the style of <artist>".
+  Audio: instrumental unless a voice line, no existing motifs, no "in the style of <composer>",
+  no real person's voice without consent.
 - A bible value lives in one place (`tokens.yaml`, `style-block.md`, canon index); chapters
   reference it.
