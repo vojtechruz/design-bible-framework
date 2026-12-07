@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-06T23:48:27+00:00",
+  "tool": "fal-queue",
+  "endpoint": "luma/agent/ray/v3.2/image-to-video",
+  "model": "Luma Ray 3.2 720p, native loop (no end frame)",
+  "params": {
+    "prompt": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": "5s",
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "loop": true
+  },
+  "prompt": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\drd-oak.1280.png",
+      "sha256": "2ae699016c1d86b01889b36859269445e704ed43540e468ddba6339ba97af567",
+      "role": "first_frame",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "drd-oak__luma-loop.mp4",
+  "sha256": "a35dd42bb896070d13bf42ce2f18f230540a949f0deb8a431630b93228c76629",
+  "duration_s": 5,
+  "price_estimate_usd": 0.3,
+  "request_id": "01a24dc0-ad13-7dc3-a26d-4d98ff80ef9e",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56539/Kv94U6kZXQSuPVKW3_f5Y_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 3276007
+    },
+    "exr_file": null
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

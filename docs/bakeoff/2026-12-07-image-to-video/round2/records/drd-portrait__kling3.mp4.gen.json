@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T00:21:37+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The man breathes slowly, his chest and shoulders rise and fall, he blinks once, his gaze stays on the viewer; the warm light flickers faintly on the scale armour. He does not turn or speak. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "restrained",
+    "run_tag": "kling3"
+  },
+  "prompt": "The man breathes slowly, his chest and shoulders rise and fall, he blinks once, his gaze stays on the viewer; the warm light flickers faintly on the scale armour. He does not turn or speak. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\drd-portrait.1280.png",
+      "sha256": "c70d07b679421eff27bb967d180971ef7c4a610526482fcaf4405842a7217eb0",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/portrait.png"
+    }
+  ],
+  "output": "drd-portrait__kling3.mp4",
+  "sha256": "95d93f717cc1a3288c54c166b390507fb910fe7f40fb98b58e353fc11135f0ea",
+  "duration_s": 5,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a24ddc-9a0f-7c81-87d2-023def06c4f2",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab565fe/Hjv-ylVfNooOHuyurdfEj_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 1602866
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

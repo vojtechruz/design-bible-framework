@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-07T00:15:00+00:00",
+  "tool": "openai-images-api",
+  "endpoint": "generations",
+  "model": "gpt-image-2.5-sunburst",
+  "params": {
+    "size": "1536x1024",
+    "quality": "medium",
+    "output_format": "png"
+  },
+  "style_file": "docs\\design-bible\\style-block.md",
+  "style": "drd-game illustration style: opaque gouache and tempera painting with visible brush strokes, no outline, edges hard on lit forms and lost in shadow, slight canvas texture, matte finish, no digital gloss or airbrush. Moderately stylised (5 of 10): realistic proportions, simplified but believable faces, medium detail density. Light: low-key, one warm torch or candle key light from upper left, cool blue-grey fill, deep coloured shadows, small highlights on metal. Palette: umber dark #1E1A17, warm surface #2B2622, amber light #E0A044, parchment #EADFC8, slate #4C5A6B, moss #5C6B3E, oxblood #9B2F2A, iron #7A7F86; saturation never above 75% except the amber light. Materials: iron dull and nicked, wood warm and grained, leather matte, cloth undyed linen and wool. Medieval Central European material culture, low fantasy, sober and grounded; no oversized weapons, no spikes, no lens flare. EXCEPTION for icons: when the subject is an icon or icon sheet, draw it instead as a pen-and-ink illustration with a dark sepia line of variable weight (#2B241E), fine hatching for shadow, flat muted wash fills from the same palette, bold simplified silhouette, no painterly rendering. Absolutely NO text, letters, numbers, runes, logos, watermarks or signatures anywhere in the image. Single subject unless stated otherwise.",
+  "subject": "Edge of a dark spruce forest at a shallow woodland stream in early spring: water running over mossy stones with small ripples and a little foam, a fallen log across the stream, bare birches, thin mist between the trunks, late afternoon light from the upper left. Wide establishing shot, horizon at one third, no characters.",
+  "prompt": "drd-game illustration style: opaque gouache and tempera painting with visible brush strokes, no outline, edges hard on lit forms and lost in shadow, slight canvas texture, matte finish, no digital gloss or airbrush. Moderately stylised (5 of 10): realistic proportions, simplified but believable faces, medium detail density. Light: low-key, one warm torch or candle key light from upper left, cool blue-grey fill, deep coloured shadows, small highlights on metal. Palette: umber dark #1E1A17, warm surface #2B2622, amber light #E0A044, parchment #EADFC8, slate #4C5A6B, moss #5C6B3E, oxblood #9B2F2A, iron #7A7F86; saturation never above 75% except the amber light. Materials: iron dull and nicked, wood warm and grained, leather matte, cloth undyed linen and wool. Medieval Central European material culture, low fantasy, sober and grounded; no oversized weapons, no spikes, no lens flare. EXCEPTION for icons: when the subject is an icon or icon sheet, draw it instead as a pen-and-ink illustration with a dark sepia line of variable weight (#2B241E), fine hatching for shadow, flat muted wash fills from the same palette, bold simplified silhouette, no painterly rendering. Absolutely NO text, letters, numbers, runes, logos, watermarks or signatures anywhere in the image. Single subject unless stated otherwise.\n\n--- SUBJECT ---\nEdge of a dark spruce forest at a shallow woodland stream in early spring: water running over mossy stones with small ripples and a little foam, a fallen log across the stream, bare birches, thin mist between the trunks, late afternoon light from the upper left. Wide establishing shot, horizon at one third, no characters.",
+  "refs": [],
+  "usage": {
+    "input_tokens": 395,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 395
+    },
+    "output_tokens": 343,
+    "output_tokens_details": {
+      "image_tokens": 343,
+      "text_tokens": 0
+    },
+    "total_tokens": 738
+  },
+  "notes": "",
+  "output": "drd-stream.png",
+  "sha256": "72b74c4cf74bb458c74948f522fdf55921ada9a7d54f4b8e77d141ab5c9bc22b"
+}

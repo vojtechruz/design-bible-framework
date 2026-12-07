@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T23:52:43+00:00",
+  "tool": "fal-queue",
+  "endpoint": "minimax/h3/image-to-video",
+  "model": "MiniMax H3 768P",
+  "params": {
+    "prompt": "The open black water in the distance heaves slowly, a few loose ropes in the rigging sway in the wind, the frozen furled sails tremble slightly, and the overcast clouds drift very slowly to the left. The ship, the ice plates and the horizon stay still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "768P",
+    "seed": 12
+  },
+  "prompt": "The open black water in the distance heaves slowly, a few loose ropes in the rigging sway in the wind, the frozen furled sails tremble slightly, and the overcast clouds drift very slowly to the left. The ship, the ice plates and the horizon stay still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\nw-brig.1280.png",
+      "sha256": "607a61be54f9d612ff52b03443454b774db2ccf1f2deff4f709263dc92c45821",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "nw-brig__h3.mp4",
+  "sha256": "91db949ec62b9555a996677b0e539dbfdd925a094b81530e93c9731a2f66d3c3",
+  "duration_s": 5,
+  "price_estimate_usd": 0.3,
+  "request_id": "01a24dc0-c53a-7a22-8333-fbdd7a3534be",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5654a/w9OSbvHhFUl9HZYzaI33K_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "w9OSbvHhFUl9HZYzaI33K_minimax-h3.mp4",
+      "file_size": 1582075
+    },
+    "expanded_prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] This is a finished oil painting on canvas with visible, textured brushwork and a matte varnish. The composition depicts a majestic multi-masted wooden sailing ship trapped within a field of jagged ice plates under a heavy, overcast sky. The ship's hull and rigging are crusted with frost, and its furled sails are frozen stiff. In the distance, the dark black water heaves with slow, heavy swells. The camera is completely locked, with no zoom, pan, or drift. The motion is subtle and continuous, creating the effect of a living painting: the open water in the distance moves with rhythmic weight, several loose ropes in the rigging sway gently in the cold wind, and the frozen, furled sails tremble slightly. The thick, grey storm clouds in the sky drift very slowly to the left, while the ship, the surrounding ice plates, and the horizon remain perfectly still. The final frame matches the first frame exactly, maintaining the integrity of the brushstrokes and color palette throughout.\n\noverall_soundscape: The low, rhythmic thrum of heavy water heaving against ice is punctuated by the occasional creak of frozen wood under tension. A constant, whistling wind weaves through the rigging, accompanied by the faint, metallic tapping of ice-covered ropes.\n\nnon_diegetic_music: N/A"
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

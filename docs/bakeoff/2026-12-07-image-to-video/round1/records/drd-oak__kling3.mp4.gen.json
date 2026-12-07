@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T23:50:01+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5
+  },
+  "prompt": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\drd-oak.1280.png",
+      "sha256": "2ae699016c1d86b01889b36859269445e704ed43540e468ddba6339ba97af567",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "drd-oak__kling3.mp4",
+  "sha256": "69746650f664ba32ea25e2849926dd944fcea111f06e2c747f6545952b315392",
+  "duration_s": 5,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a24dc0-aa16-71d0-8c58-67db547c948b",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56541/gmpdLn-VAYoiCZIKIaxjI_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 2364595
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

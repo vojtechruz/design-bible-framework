@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-07T00:15:00+00:00",
+  "tool": "openai-images-api",
+  "endpoint": "generations",
+  "model": "gpt-image-2.5-sunburst",
+  "params": {
+    "size": "1536x1024",
+    "quality": "medium",
+    "output_format": "png"
+  },
+  "style_file": "docs\\design-bible\\style-block.md",
+  "style": "Northward illustration style: oil painting on canvas in the tradition of nineteenth-century marine painting, layered opaque paint with visible brushwork, glazed dark shadows, no outline, edges soft in fog and hard on lit forms, fine canvas texture, matte varnish, no digital gloss or airbrush. Moderately realistic (4 of 10): true proportions, specific tired weathered faces, nothing prettified, medium detail density, forms simplified to what a loaded brush states in one stroke. Light: overcast polar daylight or a single whale-oil lamp from the upper left, low contrast in the distance, deep but coloured shadows, at most one small warm light per picture. Palette: tar black #14171A, slate sea #3B4A52, ice grey-blue #B8C7CF, bone #D9D2C2, frost white #EEF2F4, lamp amber #C9A961, oxblood #7E2E2A; saturation never above 60% except the lamp. Materials: tarred rope, oak planking grey with salt, grey wool and oilskin, brass gone dull, sea ice blue-grey and never white. Sober and documentary, nothing heroic or oversized; no lens flare, no god rays, no steampunk. EXCEPTION for icons: when the subject is an icon or icon sheet, ignore every painting instruction above and draw it instead as a pen-and-ink drawing: a dark ink line of variable weight (#14171A), fine parallel hatching for shadow on the lower right, at most one flat muted wash tint per icon from the palette, bold simplified silhouette that reads at 16 pixels, no paint, no realism, no gradients, no highlights, no rendering. Absolutely NO text, letters, numbers, flags with letters, logos, watermarks or signatures anywhere in the image. Single subject unless stated otherwise.",
+  "subject": "A small northern harbour at dawn: a weathered timber quay, two fishing boats moored with slack ropes, masts and rigging bare, a bank of sea fog rolling in across grey water, a single lantern on a post, low overcast light. Wide establishing shot, horizon at one third, no characters.",
+  "prompt": "Northward illustration style: oil painting on canvas in the tradition of nineteenth-century marine painting, layered opaque paint with visible brushwork, glazed dark shadows, no outline, edges soft in fog and hard on lit forms, fine canvas texture, matte varnish, no digital gloss or airbrush. Moderately realistic (4 of 10): true proportions, specific tired weathered faces, nothing prettified, medium detail density, forms simplified to what a loaded brush states in one stroke. Light: overcast polar daylight or a single whale-oil lamp from the upper left, low contrast in the distance, deep but coloured shadows, at most one small warm light per picture. Palette: tar black #14171A, slate sea #3B4A52, ice grey-blue #B8C7CF, bone #D9D2C2, frost white #EEF2F4, lamp amber #C9A961, oxblood #7E2E2A; saturation never above 60% except the lamp. Materials: tarred rope, oak planking grey with salt, grey wool and oilskin, brass gone dull, sea ice blue-grey and never white. Sober and documentary, nothing heroic or oversized; no lens flare, no god rays, no steampunk. EXCEPTION for icons: when the subject is an icon or icon sheet, ignore every painting instruction above and draw it instead as a pen-and-ink drawing: a dark ink line of variable weight (#14171A), fine parallel hatching for shadow on the lower right, at most one flat muted wash tint per icon from the palette, bold simplified silhouette that reads at 16 pixels, no paint, no realism, no gradients, no highlights, no rendering. Absolutely NO text, letters, numbers, flags with letters, logos, watermarks or signatures anywhere in the image. Single subject unless stated otherwise.\n\n--- SUBJECT ---\nA small northern harbour at dawn: a weathered timber quay, two fishing boats moored with slack ropes, masts and rigging bare, a bank of sea fog rolling in across grey water, a single lantern on a post, low overcast light. Wide establishing shot, horizon at one third, no characters.",
+  "refs": [],
+  "usage": {
+    "input_tokens": 455,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 455
+    },
+    "output_tokens": 343,
+    "output_tokens_details": {
+      "image_tokens": 343,
+      "text_tokens": 0
+    },
+    "total_tokens": 798
+  },
+  "notes": "",
+  "output": "nw-harbour.png",
+  "sha256": "4c4c4735d60c23ceb057ea74b9be83acf43c5f9276f390182bb0c2e2c73ffa15"
+}

@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-06T23:50:08+00:00",
+  "tool": "fal-queue",
+  "endpoint": "luma/agent/ray/v3.2/image-to-video",
+  "model": "Luma Ray 3.2 720p, native loop (no end frame)",
+  "params": {
+    "prompt": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": "5s",
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "loop": true
+  },
+  "prompt": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\nw-deck.1280.png",
+      "sha256": "66a78a06aab4f647afb45a8a1c7134b49645b3048b83bdbf2ad923e2a8b8aa3c",
+      "role": "first_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/event.png"
+    }
+  ],
+  "output": "nw-deck__luma-loop.mp4",
+  "sha256": "a169b3596eaef291c9e116887fe874d69ce3fd573f26213328ebf0dc31a5345c",
+  "duration_s": 5,
+  "price_estimate_usd": 0.3,
+  "request_id": "01a24dc0-d706-7383-8cc4-f1144a049c47",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56543/LF6_D492utAUUuFhDXfF5_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 2105338
+    },
+    "exr_file": null
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

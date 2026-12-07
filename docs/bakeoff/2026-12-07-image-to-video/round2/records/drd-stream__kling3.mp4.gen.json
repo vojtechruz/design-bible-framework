@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T00:21:33+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The water of the stream flows over the stones with small ripples and a little foam, the thin mist drifts slowly between the trunks, the light on the water shimmers. The trees, the rocks and the fallen log stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "restrained",
+    "run_tag": "kling3"
+  },
+  "prompt": "The water of the stream flows over the stones with small ripples and a little foam, the thin mist drifts slowly between the trunks, the light on the water shimmers. The trees, the rocks and the fallen log stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\drd-stream.1280.png",
+      "sha256": "001ebeb46a97c1a748655e05547b618ab7152fedc5eabdb391b2e878153460bb",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff-r2/stills/drd-stream.png (generated for round 2)"
+    }
+  ],
+  "output": "drd-stream__kling3.mp4",
+  "sha256": "927a8826d762f2c5dfb7b0111f5895f1864184b64b2b28a8a7d5fac2270e207a",
+  "duration_s": 5,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a24ddc-8b81-7281-bf0e-dfe8c1cd6ad1",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab565fc/XB1fv58HsUYIqN3jehAT5_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 2743642
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

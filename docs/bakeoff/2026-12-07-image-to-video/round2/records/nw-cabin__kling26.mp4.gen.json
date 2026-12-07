@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-07T18:16:44+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v2.6/pro/image-to-video",
+  "model": "Kling 2.6 Pro, no audio",
+  "params": {
+    "prompt": "The hanging lamp sways very gently with the ship and its light rocks across the table and the walls, the flame flickers, the sea outside the window heaves slowly, the hanging coat stirs. Everything else stays still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+    "duration": "5",
+    "generate_audio": false,
+    "prompt_variant": "restrained",
+    "run_tag": "kling26"
+  },
+  "prompt": "The hanging lamp sways very gently with the ship and its light rocks across the table and the walls, the flame flickers, the sea outside the window heaves slowly, the hanging coat stirs. Everything else stays still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\nw-cabin.1280.png",
+      "sha256": "ca578cdd0d1a739f029e2211327d79490726daa25c176fd4ec6809c775848c31",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff-r2/stills/nw-cabin.png (generated for round 2)"
+    }
+  ],
+  "output": "nw-cabin__kling26.mp4",
+  "sha256": "7b4922352ad214f371c5bb19e9caace28243e0afcdc986fdb7463175bf1a7104",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.35,
+  "request_id": "01a251b5-3148-7362-a811-9403bb0d4692",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f31/cp1oD3Vv8f6GlX2KU_c6n_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 2507301
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

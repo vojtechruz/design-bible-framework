@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T23:50:05+00:00",
+  "tool": "fal-queue",
+  "endpoint": "alibaba/wan-3.0/image-to-video",
+  "model": "Wan 3.0 720p, no audio",
+  "params": {
+    "prompt": "The open black water in the distance heaves slowly, a few loose ropes in the rigging sway in the wind, the frozen furled sails tremble slightly, and the overcast clouds drift very slowly to the left. The ship, the ice plates and the horizon stay still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "adaptive",
+    "audio": false,
+    "seed": 12
+  },
+  "prompt": "The open black water in the distance heaves slowly, a few loose ropes in the rigging sway in the wind, the frozen furled sails tremble slightly, and the overcast clouds drift very slowly to the left. The ship, the ice plates and the horizon stay still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\nw-brig.1280.png",
+      "sha256": "607a61be54f9d612ff52b03443454b774db2ccf1f2deff4f709263dc92c45821",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "nw-brig__wan3.mp4",
+  "sha256": "a5beea839cf1cc85556ed5e6276a894754249e8857466d41a63b52e996f3ed92",
+  "duration_s": 5,
+  "price_estimate_usd": 0.5,
+  "request_id": "01a24dc0-c826-7040-828a-2e61ce488830",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56544/VxTtAJIB-XtnhUdWjdgby_uRgsPGmX.mp4",
+      "content_type": "video/mp4",
+      "file_name": "VxTtAJIB-XtnhUdWjdgby_uRgsPGmX.mp4",
+      "file_size": 6089771,
+      "width": 1174,
+      "height": 784,
+      "fps": 30.0,
+      "duration": 5.0,
+      "num_frames": 150
+    },
+    "seed": 12,
+    "duration": 5.0,
+    "actual_prompt": null
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

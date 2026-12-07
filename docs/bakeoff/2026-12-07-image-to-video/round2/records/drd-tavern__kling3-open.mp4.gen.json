@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T18:17:59+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The candle flame on the table flickers and leans a little, its warm light pulsing softly on the mugs, the jug and the table top; the fire in the hearth at the back flickers and the embers glow and dim; a thin thread of smoke rises from the candle. Everything else in the room stays still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "restrained",
+    "run_tag": "kling3-open"
+  },
+  "prompt": "The candle flame on the table flickers and leans a little, its warm light pulsing softly on the mugs, the jug and the table top; the fire in the hearth at the back flickers and the embers glow and dim; a thin thread of smoke rises from the candle. Everything else in the room stays still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\drd-tavern.1280.png",
+      "sha256": "657d64527b3dfdb8df40a6a00ab87231a362cb33f308f7c225d0f119e11deee1",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff/stills/drd-tavern.png (generated for the bake-off, not canon)"
+    }
+  ],
+  "output": "drd-tavern__kling3-open.mp4",
+  "sha256": "7f90128814684ad1619446f9a6c1da07296d0278895ba305ff25d6c957592899",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a251b5-4080-7893-9316-740e33ed08dc",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f3a/Cbh8Bc_sCMG4YbKUtYSsd_mxP896Zx.mp4",
+      "content_type": "video/mp4",
+      "file_name": "Cbh8Bc_sCMG4YbKUtYSsd_mxP896Zx.mp4",
+      "file_size": 982118
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

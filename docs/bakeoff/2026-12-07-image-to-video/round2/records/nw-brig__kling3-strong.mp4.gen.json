@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T00:22:53+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The open water heaves with rolling swells, the loose rigging and the frozen sails flap in a strong wind, snow begins to blow across the ice, the clouds race to the left. The ship and the ice plates stay in place. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "strong",
+    "run_tag": "kling3-strong"
+  },
+  "prompt": "The open water heaves with rolling swells, the loose rigging and the frozen sails flap in a strong wind, snow begins to blow across the ice, the clouds race to the left. The ship and the ice plates stay in place. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\nw-brig.1280.png",
+      "sha256": "607a61be54f9d612ff52b03443454b774db2ccf1f2deff4f709263dc92c45821",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "nw-brig__kling3-strong.mp4",
+  "sha256": "9368765daecb6acd5520e0d5eff96d06c3fbae5a4a8fbc82feca0c85f7f38ad2",
+  "duration_s": 5,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a24ddc-b5ab-7112-bc5c-eae067dd4419",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56607/dBthXevbQ7WY406kxEH0V_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 2061170
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

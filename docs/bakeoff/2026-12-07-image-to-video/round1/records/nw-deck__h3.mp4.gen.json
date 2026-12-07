@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T23:53:00+00:00",
+  "tool": "fal-queue",
+  "endpoint": "minimax/h3/image-to-video",
+  "model": "MiniMax H3 768P",
+  "params": {
+    "prompt": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "768P",
+    "seed": 12
+  },
+  "prompt": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\nw-deck.1280.png",
+      "sha256": "66a78a06aab4f647afb45a8a1c7134b49645b3048b83bdbf2ad923e2a8b8aa3c",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/event.png"
+    }
+  ],
+  "output": "nw-deck__h3.mp4",
+  "sha256": "82e9b9a9ead9f19b4d5a7010d3463dd3f16d3ba0efdb7d94055718e0de9d7a08",
+  "duration_s": 5,
+  "price_estimate_usd": 0.3,
+  "request_id": "01a24dc0-d29d-7fb3-a9c7-1c6af6b776da",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5654c/909u-NX-jpQxy8ZkmLD_8_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "909u-NX-jpQxy8ZkmLD_8_minimax-h3.mp4",
+      "file_size": 1301453
+    },
+    "expanded_prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] This is a finished oil painting on canvas with visible, expressive brushwork and a matte varnish. The scene depicts three weathered sailors on the deck of a wooden ship at night, navigating an icy sea. In the foreground, (S1), an older man with a thick beard and dark knit cap holds a glowing brass lantern that casts a warm, flickering amber light over his face and heavy wool coat. Beside him, (S2) and (S3) lean over the wooden gunwale, their expressions tense and focused as they stare into the dark water. The sea is dark and choppy, filled with jagged white ice floes drifting under a heavy sky. Deep beneath the surface, a pale, bioluminescent light breathes slowly from the depths. The camera is completely locked with no zoom, pan, or drift. The motion is incredibly subtle: the sea heaves slowly against the wooden hull, with small waves catching the golden pulse of the lantern. The flame inside the lantern flickers irregularly, causing the light to pulse faintly across the textures of the men's weathered clothing and skin. (S1), (S2), and (S3) breathe visibly but minimally, barely shifting their weight against the wood. The ice floes drift imperceptibly in the background. The final frame matches the first frame exactly, maintaining the static painterly aesthetic throughout.\n\noverall_soundscape: The rhythmic, heavy thumping of ocean waves heaving against a wooden hull is constant. Soft creaking of the ship's timbers under tension is heard alongside the low, synchronized heavy breathing of the three men. A faint, ghostly whistling of wind passing through the rigging creates a cold, desolate atmosphere.\n\nnon_diegetic_music: N/A"
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

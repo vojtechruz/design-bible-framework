@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-07T18:19:14+00:00",
+  "tool": "fal-queue",
+  "endpoint": "alibaba/wan-3.0/image-to-video",
+  "model": "Wan 3.0 720p, no audio",
+  "params": {
+    "prompt": "The candle flame dances and gutters, throwing moving light and shadow across the table, the mugs, the jug and the walls; the hearth fire blazes up and settles with sparks rising; the hanging herbs sway; the window shutter rattles slightly. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "adaptive",
+    "audio": false,
+    "seed": 12,
+    "prompt_variant": "strong",
+    "run_tag": "wan3-strong"
+  },
+  "prompt": "The candle flame dances and gutters, throwing moving light and shadow across the table, the mugs, the jug and the walls; the hearth fire blazes up and settles with sparks rising; the hanging herbs sway; the window shutter rattles slightly. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\drd-tavern.1280.png",
+      "sha256": "657d64527b3dfdb8df40a6a00ab87231a362cb33f308f7c225d0f119e11deee1",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff/stills/drd-tavern.png (generated for the bake-off, not canon)"
+    }
+  ],
+  "output": "drd-tavern__wan3-strong.mp4",
+  "sha256": "e7685f1d307a652bfb1241b084a88b033c8b47af0fccb715fb748483abef9aff",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.5,
+  "request_id": "01a251b5-35e4-75f0-826c-870ff7763c78",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f42/5tK2EfFH0vT2x14jHVEYb_Y5uigbrd.mp4",
+      "content_type": "video/mp4",
+      "file_name": "5tK2EfFH0vT2x14jHVEYb_Y5uigbrd.mp4",
+      "file_size": 4863458,
+      "width": 1174,
+      "height": 784,
+      "fps": 30.0,
+      "duration": 5.0,
+      "num_frames": 150
+    },
+    "seed": 12,
+    "duration": 5.0,
+    "actual_prompt": null
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

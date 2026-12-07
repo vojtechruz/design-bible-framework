@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-07T18:19:37+00:00",
+  "tool": "fal-queue",
+  "endpoint": "alibaba/wan-3.0/image-to-video",
+  "model": "Wan 3.0 720p, no audio",
+  "params": {
+    "prompt": "The sea rolls heavily against the hull with spray and foam catching the lantern light; the lantern swings and its flame flares; the men sway with the ship and lean further out; the pale light under the water pulses and drifts; sleet blows across the scene. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "adaptive",
+    "audio": false,
+    "seed": 12,
+    "prompt_variant": "strong",
+    "run_tag": "wan3-strong"
+  },
+  "prompt": "The sea rolls heavily against the hull with spray and foam catching the lantern light; the lantern swings and its flame flares; the men sway with the ship and lean further out; the pale light under the water pulses and drifts; sleet blows across the scene. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\nw-deck.1280.png",
+      "sha256": "66a78a06aab4f647afb45a8a1c7134b49645b3048b83bdbf2ad923e2a8b8aa3c",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/event.png"
+    }
+  ],
+  "output": "nw-deck__wan3-strong.mp4",
+  "sha256": "8b422203f99d5a4d35c63b648a8e8491fd4d2d6775b294e51baea956e4dc17a9",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.5,
+  "request_id": "01a251b5-38e8-7371-9519-99140d95c87b",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f44/Syrdyvxdr5l9aP_0paCq8_7lojjL0t.mp4",
+      "content_type": "video/mp4",
+      "file_name": "Syrdyvxdr5l9aP_0paCq8_7lojjL0t.mp4",
+      "file_size": 7340220,
+      "width": 1174,
+      "height": 784,
+      "fps": 30.0,
+      "duration": 5.0,
+      "num_frames": 150
+    },
+    "seed": 12,
+    "duration": 5.0,
+    "actual_prompt": null
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

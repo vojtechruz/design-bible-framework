@@ -1,0 +1,186 @@
+{
+  "out": ".",
+  "duration_s": 5,
+  "seed": 12,
+  "bibles": {
+    "gouache": {
+      "medium": "opaque gouache and tempera painting with visible brush strokes and a matte finish",
+      "negative": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare"
+    },
+    "oil": {
+      "medium": "oil painting on canvas with visible brushwork and a matte varnish",
+      "negative": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays"
+    }
+  },
+  "skeleton": "{motion} This is a finished {medium}: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "variants": {
+    "restrained": {
+      "skeleton": "{motion} This is a finished {medium}: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+      "motion_key": "motion"
+    },
+    "strong": {
+      "skeleton": "{motion} This is a finished {medium}: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+      "motion_key": "motion_strong"
+    }
+  },
+  "stills": [
+    {
+      "name": "drd-oak",
+      "path": "stills/drd-oak.1280.png",
+      "bible": "gouache",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/location.png",
+      "motion": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still.",
+      "motion_strong": "The bare branches of the oak sway in a gusting wind and the ribbons whip and flutter, the chimney smoke is torn sideways, the low clouds roll across the sky and the sun's glow pulses behind them, the grass and the small flowering tree bend. The oak trunk, the hill and the houses stay in place."
+    },
+    {
+      "name": "drd-tavern",
+      "path": "stills/drd-tavern.1280.png",
+      "bible": "gouache",
+      "source": "scratch/video-bakeoff/stills/drd-tavern.png (generated for the bake-off, not canon)",
+      "motion": "The candle flame on the table flickers and leans a little, its warm light pulsing softly on the mugs, the jug and the table top; the fire in the hearth at the back flickers and the embers glow and dim; a thin thread of smoke rises from the candle. Everything else in the room stays still.",
+      "motion_strong": "The candle flame dances and gutters, throwing moving light and shadow across the table, the mugs, the jug and the walls; the hearth fire blazes up and settles with sparks rising; the hanging herbs sway; the window shutter rattles slightly."
+    },
+    {
+      "name": "nw-brig",
+      "path": "stills/nw-brig.1280.png",
+      "bible": "oil",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/location.png",
+      "motion": "The open black water in the distance heaves slowly, a few loose ropes in the rigging sway in the wind, the frozen furled sails tremble slightly, and the overcast clouds drift very slowly to the left. The ship, the ice plates and the horizon stay still.",
+      "motion_strong": "The open water heaves with rolling swells, the loose rigging and the frozen sails flap in a strong wind, snow begins to blow across the ice, the clouds race to the left. The ship and the ice plates stay in place."
+    },
+    {
+      "name": "nw-deck",
+      "path": "stills/nw-deck.1280.png",
+      "bible": "oil",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/event.png",
+      "motion": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up.",
+      "motion_strong": "The sea rolls heavily against the hull with spray and foam catching the lantern light; the lantern swings and its flame flares; the men sway with the ship and lean further out; the pale light under the water pulses and drifts; sleet blows across the scene."
+    },
+    {
+      "name": "drd-stream",
+      "path": "stills/drd-stream.1280.png",
+      "bible": "gouache",
+      "source": "scratch/video-bakeoff-r2/stills/drd-stream.png (generated for round 2)",
+      "motion": "The water of the stream flows over the stones with small ripples and a little foam, the thin mist drifts slowly between the trunks, the light on the water shimmers. The trees, the rocks and the fallen log stay still.",
+      "motion_strong": "The stream rushes over the stones with splashing foam and rippling reflections, the mist rolls between the trunks, the birch twigs and the dry grass sway in the wind, the clouds move across the sky."
+    },
+    {
+      "name": "drd-dungeon",
+      "path": "stills/drd-dungeon.1280.png",
+      "bible": "gouache",
+      "source": "scratch/video-bakeoff-r2/stills/drd-dungeon.png (generated for round 2)",
+      "motion": "The torch flame flickers and its smoke curls up to the vault, the light on the stone wall pulses gently and the reflection in the puddle wavers. The walls, the floor and the door stay still.",
+      "motion_strong": "The torch flame leaps and roars in a draught, smoke billows along the vault, moving light and shadow sweep across the walls and the puddle ripples; the far door creaks a little wider."
+    },
+    {
+      "name": "drd-portrait",
+      "path": "stills/drd-portrait.1280.png",
+      "bible": "gouache",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/portrait.png",
+      "motion": "The man breathes slowly, his chest and shoulders rise and fall, he blinks once, his gaze stays on the viewer; the warm light flickers faintly on the scale armour. He does not turn or speak.",
+      "motion_strong": "The man breathes, blinks, turns his head slightly away and looks back at the viewer, his expression hardens a little, the light plays over the scale armour and the shield."
+    },
+    {
+      "name": "nw-harbour",
+      "path": "stills/nw-harbour.1280.png",
+      "bible": "oil",
+      "source": "scratch/video-bakeoff-r2/stills/nw-harbour.png (generated for round 2)",
+      "motion": "The sea fog rolls slowly in across the water, the boats rock gently on the swell with their rigging swaying, the lantern glows and flickers, small ripples cross the harbour. The quay, the houses and the mountains stay still.",
+      "motion_strong": "The fog bank pours into the harbour and swallows the far boat, the boats pitch on a swell with their rigging swinging, the lantern swings on its chain, waves lap against the quay and the clouds race overhead."
+    },
+    {
+      "name": "nw-cabin",
+      "path": "stills/nw-cabin.1280.png",
+      "bible": "oil",
+      "source": "scratch/video-bakeoff-r2/stills/nw-cabin.png (generated for round 2)",
+      "motion": "The hanging lamp sways very gently with the ship and its light rocks across the table and the walls, the flame flickers, the sea outside the window heaves slowly, the hanging coat stirs. Everything else stays still.",
+      "motion_strong": "The cabin tilts and rights itself with the ship's roll, the lamp swings widely and its light sweeps the room, the coat and the curtains swing, the chart slides a little on the table, the sea outside the window rolls past."
+    },
+    {
+      "name": "nw-portrait",
+      "path": "stills/nw-portrait.1280.png",
+      "bible": "oil",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/portrait.png",
+      "motion": "The young man breathes unevenly, blinks, his eyes shift slightly as if following something off to the side; strands of his hair stir in the wind; the light stays constant. He does not turn or speak.",
+      "motion_strong": "The young man breathes hard, his eyes dart to the side and back, he swallows and his lips part, his hair and scarf blow in the wind, he turns his head a little toward the viewer."
+    }
+  ],
+  "runs": [
+    {
+      "tag": "kling3",
+      "model": "kling3",
+      "variant": "restrained"
+    },
+    {
+      "tag": "kling3-strong",
+      "model": "kling3",
+      "variant": "strong"
+    },
+    {
+      "tag": "kling26",
+      "model": "kling26",
+      "variant": "restrained"
+    },
+    {
+      "tag": "wan3-strong",
+      "model": "wan3",
+      "variant": "strong",
+      "stills": [
+        "drd-oak",
+        "drd-tavern",
+        "nw-brig",
+        "nw-deck"
+      ]
+    },
+    {
+      "tag": "kling3-cfg03",
+      "model": "kling3",
+      "variant": "restrained",
+      "overrides": {
+        "cfg_scale": 0.3
+      },
+      "stills": [
+        "drd-tavern",
+        "nw-deck"
+      ]
+    },
+    {
+      "tag": "kling3-cfg07",
+      "model": "kling3",
+      "variant": "restrained",
+      "overrides": {
+        "cfg_scale": 0.7
+      },
+      "stills": [
+        "drd-tavern",
+        "nw-deck"
+      ]
+    },
+    {
+      "tag": "kling3-open",
+      "model": "kling3",
+      "variant": "restrained",
+      "overrides": {
+        "end_image_url": null
+      },
+      "stills": [
+        "drd-tavern",
+        "nw-deck",
+        "drd-stream",
+        "drd-dungeon"
+      ]
+    },
+    {
+      "tag": "kling3-10s",
+      "model": "kling3",
+      "variant": "restrained",
+      "overrides": {
+        "duration": "10"
+      },
+      "stills": [
+        "drd-tavern",
+        "nw-deck"
+      ]
+    }
+  ]
+}

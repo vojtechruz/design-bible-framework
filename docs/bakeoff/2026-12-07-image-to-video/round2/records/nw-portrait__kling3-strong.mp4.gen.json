@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T18:13:37+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The young man breathes hard, his eyes dart to the side and back, he swallows and his lips part, his hair and scarf blow in the wind, he turns his head a little toward the viewer. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "strong",
+    "run_tag": "kling3-strong"
+  },
+  "prompt": "The young man breathes hard, his eyes dart to the side and back, he swallows and his lips part, his hair and scarf blow in the wind, he turns his head a little toward the viewer. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\nw-portrait.1280.png",
+      "sha256": "643784495d00667199f8593d2373774b06935a7f0b7008279331ac433e3b9b4d",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/portrait.png"
+    }
+  ],
+  "output": "nw-portrait__kling3-strong.mp4",
+  "sha256": "3699c8e4d4920b54f759ea2cb49b3d5060b1106cc0b903a72fb350341aedd2b0",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a251b4-ebb2-7b63-b939-afa906f92536",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f21/F5imJSH3k8F2Fjwiw_R6k_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 1392139
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

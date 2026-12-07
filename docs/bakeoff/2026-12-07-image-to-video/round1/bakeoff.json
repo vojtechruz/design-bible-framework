@@ -1,0 +1,53 @@
+{
+  "out": ".",
+  "duration_s": 5,
+  "seed": 12,
+  "bibles": {
+    "gouache": {
+      "medium": "opaque gouache and tempera painting with visible brush strokes and a matte finish",
+      "negative": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare"
+    },
+    "oil": {
+      "medium": "oil painting on canvas with visible brushwork and a matte varnish",
+      "negative": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays"
+    }
+  },
+  "skeleton": "{motion} This is a finished {medium}: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "stills": [
+    {
+      "name": "drd-oak",
+      "path": "stills/drd-oak.1280.png",
+      "bible": "gouache",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/location.png",
+      "motion": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still."
+    },
+    {
+      "name": "drd-tavern",
+      "path": "stills/drd-tavern.1280.png",
+      "bible": "gouache",
+      "source": "scratch/video-bakeoff/stills/drd-tavern.png (generated for the bake-off, not canon)",
+      "motion": "The candle flame on the table flickers and leans a little, its warm light pulsing softly on the mugs, the jug and the table top; the fire in the hearth at the back flickers and the embers glow and dim; a thin thread of smoke rises from the candle. Everything else in the room stays still."
+    },
+    {
+      "name": "nw-brig",
+      "path": "stills/nw-brig.1280.png",
+      "bible": "oil",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/location.png",
+      "motion": "The open black water in the distance heaves slowly, a few loose ropes in the rigging sway in the wind, the frozen furled sails tremble slightly, and the overcast clouds drift very slowly to the left. The ship, the ice plates and the horizon stay still."
+    },
+    {
+      "name": "nw-deck",
+      "path": "stills/nw-deck.1280.png",
+      "bible": "oil",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/event.png",
+      "motion": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up."
+    }
+  ],
+  "models": [
+    "h3",
+    "kling3",
+    "wan3",
+    "luma-loop",
+    "h3-480"
+  ]
+}

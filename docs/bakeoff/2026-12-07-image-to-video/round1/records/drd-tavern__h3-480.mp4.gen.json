@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T23:51:08+00:00",
+  "tool": "fal-queue",
+  "endpoint": "minimax/h3/image-to-video",
+  "model": "MiniMax H3 480P (cheap tier)",
+  "params": {
+    "prompt": "The candle flame on the table flickers and leans a little, its warm light pulsing softly on the mugs, the jug and the table top; the fire in the hearth at the back flickers and the embers glow and dim; a thin thread of smoke rises from the candle. Everything else in the room stays still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "480P",
+    "seed": 12
+  },
+  "prompt": "The candle flame on the table flickers and leans a little, its warm light pulsing softly on the mugs, the jug and the table top; the fire in the hearth at the back flickers and the embers glow and dim; a thin thread of smoke rises from the candle. Everything else in the room stays still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\drd-tavern.1280.png",
+      "sha256": "657d64527b3dfdb8df40a6a00ab87231a362cb33f308f7c225d0f119e11deee1",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff/stills/drd-tavern.png (generated for the bake-off, not canon)"
+    }
+  ],
+  "output": "drd-tavern__h3-480.mp4",
+  "sha256": "bd2f0a23371a5724a04a05c818610464178147882d0e56e2b8975169f07cc079",
+  "duration_s": 5,
+  "price_estimate_usd": 0.25,
+  "request_id": "01a24dc0-bc30-78b2-9a03-6e5b50592285",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56546/ZJzBeuF68HDQmCpnrQmGT_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "ZJzBeuF68HDQmCpnrQmGT_minimax-h3.mp4",
+      "file_size": 741094
+    },
+    "expanded_prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] This is a finished opaque gouache and tempera painting with visible, expressive brush strokes and a distinct matte finish. The scene depicts a rustic medieval interior at night. In the foreground, a heavy wooden table holds a flickering candle in a metal holder, two weathered pewter mugs, and a large earthenware clay jug. In the background, a large stone hearth contains a crackling fire with an iron cauldron hanging above it. The room is filled with wooden beams, dried herbs hanging from the ceiling, and various rustic vessels. The camera is completely static, with no movement. The motion is slow, subtle, and continuous: the candle flame flickers and leans slightly to the side, casting a soft, pulsing warm light across the textured surfaces of the mugs, jug, and the tabletop. A thin, wispy thread of smoke rises lazily upward from the candle wick. Simultaneously, the fire in the hearth flickers, with orange embers glowing brightly and dimming as the logs shift. The rest of the room—the furniture, the walls, and the shadows—remains perfectly still, creating the effect of a living painting. The final frame matches the first frame exactly.\n\noverall_soundscape: The gentle, rhythmic crackle and popping of the wood fire in the hearth dominates the silence, accompanied by the faint, airy hiss of the candle wick. A subtle, low-frequency ambient hum suggests the heavy atmosphere of the enclosed stone room.\n\nnon_diegetic_music: N/A"
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

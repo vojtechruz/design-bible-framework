@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T23:53:02+00:00",
+  "tool": "fal-queue",
+  "endpoint": "minimax/h3/image-to-video",
+  "model": "MiniMax H3 480P (cheap tier)",
+  "params": {
+    "prompt": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "480P",
+    "seed": 12
+  },
+  "prompt": "The sea heaves slowly against the hull with small waves catching the lantern light; the lantern flame flickers and its glow pulses faintly on the men's faces and coats; the pale light deep under the water breathes slowly; the three men breathe and barely shift their weight; the ice floes drift imperceptibly. No one turns or looks up. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\nw-deck.1280.png",
+      "sha256": "66a78a06aab4f647afb45a8a1c7134b49645b3048b83bdbf2ad923e2a8b8aa3c",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/northward/docs/design-bible/canon/style/event.png"
+    }
+  ],
+  "output": "nw-deck__h3-480.mp4",
+  "sha256": "c6847ba9c788313933615448680c686e3d7970d6024c032a1d92c0c3c3a12e26",
+  "duration_s": 5,
+  "price_estimate_usd": 0.25,
+  "request_id": "01a24dc0-d87c-7b12-a1dd-466fb224d828",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56551/jFVlwbTVQSgNAP-quvjJY_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "jFVlwbTVQSgNAP-quvjJY_minimax-h3.mp4",
+      "file_size": 592308
+    },
+    "expanded_prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] This is a finished oil painting on canvas with visible brushwork and a matte varnish. The composition depicts three weathered men on the deck of a dark wooden ship at night, looking over the edge into icy waters. (S1), a bearded man in a dark cap and heavy coat, holds a flickering oil lantern that casts a warm, pulsing amber light over his face and the wooden hull. (S2) and (S3) lean over the gunwale, their expressions intense and fixed on the water below. The sea is dark and choppy, filled with white ice floes drifting under a heavy sky. Deep beneath the surface, a pale, bioluminescent light breathes with a slow rhythmic glow. The camera is completely locked with no motion. The only movement is incredibly subtle and continuous: the sea heaves slowly against the wooden hull with small waves catching the golden light of the lantern. The lantern flame flickers rhythmically, causing its glow to pulse across the textures of the men's heavy wool coats and skin. The men breathe heavily in visible mist, barely shifting their weight against the deck, while the ice floes drift imperceptibly in the background. The final frame matches the first frame exactly, maintaining the painterly aesthetic throughout.\n\noverall_soundscape: The rhythmic, heavy creaking of a wooden ship hull against a swelling sea. Soft, repetitive slaps of cold water against the side of the boat are punctuated by the low, whistling wind through the rigging. The audible, synchronized breathing of the three men is heard in the cold air, accompanied by the faint, crystalline shifting of ice floes grinding against each other.\n\nnon_diegetic_music: N/A"
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

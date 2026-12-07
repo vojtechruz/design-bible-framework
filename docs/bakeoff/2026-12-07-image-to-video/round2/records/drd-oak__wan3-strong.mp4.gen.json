@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-07T18:20:40+00:00",
+  "tool": "fal-queue",
+  "endpoint": "alibaba/wan-3.0/image-to-video",
+  "model": "Wan 3.0 720p, no audio",
+  "params": {
+    "prompt": "The bare branches of the oak sway in a gusting wind and the ribbons whip and flutter, the chimney smoke is torn sideways, the low clouds roll across the sky and the sun's glow pulses behind them, the grass and the small flowering tree bend. The oak trunk, the hill and the houses stay in place. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "720p",
+    "aspect_ratio": "adaptive",
+    "audio": false,
+    "seed": 12,
+    "prompt_variant": "strong",
+    "run_tag": "wan3-strong"
+  },
+  "prompt": "The bare branches of the oak sway in a gusting wind and the ribbons whip and flutter, the chimney smoke is torn sideways, the low clouds roll across the sky and the sun's glow pulses behind them, the grass and the small flowering tree bend. The oak trunk, the hill and the houses stay in place. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep the brushstrokes, the colours, the lighting and the composition as in the image, nothing turns photographic or smooth. The camera is locked: no zoom, no pan. The motion is clearly visible, natural and continuous, like a painting come alive, and it settles so that the final frame matches the first frame. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\drd-oak.1280.png",
+      "sha256": "2ae699016c1d86b01889b36859269445e704ed43540e468ddba6339ba97af567",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "drd-oak__wan3-strong.mp4",
+  "sha256": "8384ff6715c537b33a238987d7d01ea812237045b8bcc51df0b0bcd0f8c48776",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.5,
+  "request_id": "01a251b5-345e-74d1-8e87-c20ea39d38e0",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f4a/EdVxs-HIleDrSEgqqaY51_Wy8HA2Pm.mp4",
+      "content_type": "video/mp4",
+      "file_name": "EdVxs-HIleDrSEgqqaY51_Wy8HA2Pm.mp4",
+      "file_size": 7109504,
+      "width": 1174,
+      "height": 784,
+      "fps": 30.0,
+      "duration": 5.0,
+      "num_frames": 150
+    },
+    "seed": 12,
+    "duration": 5.0,
+    "actual_prompt": null
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T00:20:34+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The sea fog rolls slowly in across the water, the boats rock gently on the swell with their rigging swaying, the lantern glows and flickers, small ripples cross the harbour. The quay, the houses and the mountains stay still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "restrained",
+    "run_tag": "kling3"
+  },
+  "prompt": "The sea fog rolls slowly in across the water, the boats rock gently on the swell with their rigging swaying, the lantern glows and flickers, small ripples cross the harbour. The quay, the houses and the mountains stay still. This is a finished oil painting on canvas with visible brushwork and a matte varnish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare, god rays",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\nw-harbour.1280.png",
+      "sha256": "14d54488889bfe3e4c24895eeb746272854c87706020e288053c0e76a13d73c4",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff-r2/stills/nw-harbour.png (generated for round 2)"
+    }
+  ],
+  "output": "nw-harbour__kling3.mp4",
+  "sha256": "4d904bb3d937b39e9ed10520c19f5ed03cb462429bc3265fbb311c3cda5f0135",
+  "duration_s": 5,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a24ddc-a166-7121-94b2-29297eb0c3a3",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab565fa/SCW5z6mFpO1qv_0slL6pi_output.mp4",
+      "content_type": "video/mp4",
+      "file_name": "output.mp4",
+      "file_size": 3058024
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "oil",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

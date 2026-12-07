@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-07T18:18:02+00:00",
+  "tool": "fal-queue",
+  "endpoint": "fal-ai/kling-video/v3/standard/image-to-video",
+  "model": "Kling 3.0 standard, no audio",
+  "params": {
+    "prompt": "The torch flame flickers and its smoke curls up to the vault, the light on the stone wall pulses gently and the reflection in the puddle wavers. The walls, the floor and the door stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+    "duration": "5",
+    "generate_audio": false,
+    "cfg_scale": 0.5,
+    "prompt_variant": "restrained",
+    "run_tag": "kling3-open"
+  },
+  "prompt": "The torch flame flickers and its smoke curls up to the vault, the light on the stone wall pulses gently and the reflection in the puddle wavers. The walls, the floor and the door stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff-r2\\stills\\drd-dungeon.1280.png",
+      "sha256": "1703e44ccda23c4105219fa83ff6534b2273cb9f8909be310656f3ebfa19b153",
+      "role": "first_and_last_frame",
+      "source": "scratch/video-bakeoff-r2/stills/drd-dungeon.png (generated for round 2)"
+    }
+  ],
+  "output": "drd-dungeon__kling3-open.mp4",
+  "sha256": "9287744ef5814ad43b10d5755cf5a279b9ef68b3993473df82407773f326a006",
+  "duration_s": 5.0,
+  "price_estimate_usd": 0.42,
+  "request_id": "01a251b5-452f-7960-ad2c-38b47c7c3fac",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57f39/kPwPwJF_BuGbVcFQo7Cfg_VgQWIImk.mp4",
+      "content_type": "video/mp4",
+      "file_name": "kPwPwJF_BuGbVcFQo7Cfg_VgQWIImk.mp4",
+      "file_size": 1127027
+    }
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}

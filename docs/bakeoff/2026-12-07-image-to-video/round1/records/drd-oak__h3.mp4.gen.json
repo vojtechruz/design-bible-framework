@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06T23:51:27+00:00",
+  "tool": "fal-queue",
+  "endpoint": "minimax/h3/image-to-video",
+  "model": "MiniMax H3 768P",
+  "params": {
+    "prompt": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+    "duration": 5,
+    "resolution": "768P",
+    "seed": 12
+  },
+  "prompt": "The ribbons tied to the oak branches stir gently in a light wind, the chimney smoke above the cottages drifts slowly up and to the right, the low clouds creep almost imperceptibly, and the warm window lights of the nearest cottage flicker faintly. The oak, the hill, the rocks and the houses stay still. This is a finished opaque gouache and tempera painting with visible brush strokes and a matte finish: keep every brushstroke, the colours, the lighting and the composition exactly as in the image, nothing turns photographic or smooth. The camera is completely locked: no zoom, no pan, no drift. The motion is slow, subtle and continuous, like a living painting, and the final frame matches the first frame exactly. No new objects, no new characters, no text.",
+  "negative_prompt": "photorealistic, photograph, 3D render, smooth digital gloss, airbrush, camera movement, zoom, pan, dolly, parallax, morphing, melting, new objects, people appearing, text, watermark, blur, flicker of the whole image, lens flare",
+  "refs": [
+    {
+      "path": "C:\\projects\\design-bible-framework\\scratch\\video-bakeoff\\stills\\drd-oak.1280.png",
+      "sha256": "2ae699016c1d86b01889b36859269445e704ed43540e468ddba6339ba97af567",
+      "role": "first_and_last_frame",
+      "source": "C:/projects/drd-game/docs/design-bible/canon/style/location.png"
+    }
+  ],
+  "output": "drd-oak__h3.mp4",
+  "sha256": "27ed88fef4569c66b47475b58d6f4979773f9e36d1607cb8bd889db586b93e5e",
+  "duration_s": 5,
+  "price_estimate_usd": 0.3,
+  "request_id": "01a24dc0-a897-78d2-bfca-4eda8acb08a7",
+  "raw_response": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56543/8Atr2r9D9IbVle5h0Gl4m_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "8Atr2r9D9IbVle5h0Gl4m_minimax-h3.mp4",
+      "file_size": 1866019
+    },
+    "expanded_prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] This is a finished opaque gouache and tempera painting with visible, expressive brushstrokes and a matte finish. The composition features a massive, gnarled oak tree on a rocky hill in the foreground, overlooking a valley filled with a small village of thatched-roof cottages nestled against a dense pine forest under a sunset sky. The sun is low on the horizon, casting a warm glow through heavy clouds. The camera is completely locked with no motion. The movement movement is slow and subtle, creating the effect of a living painting: the colorful ribbons tied to the bare branches of the oak stir gently in a light breeze. In the village, thin plumes of white smoke from the various cottage chimneys drift slowly upward and slightly to the right. In the distant valley, low-hanging clouds and mist creep almost imperceptibly through the trees. In the nearest cottage, the warm golden light from the windows flickers faintly as if from a hearth. The oak tree, the hill, the rocks, and the houses remain perfectly still. The video begins and ends with identical frames, creating a seamless loop.\n\noverall_soundscape: A soft, consistent wind whistles through the bare branches of the oak tree, accompanied by the faint rustle of fabric ribbons. Distant,, the quiet crackle of wood fires is heard from the village, with the deep, atmospheric silence of a forest at dusk.\n\nnon_diegetic_music: A minimalist, melancholic cello melody plays at a slow tempo, with long sustained notes that enhance the peaceful yet contemplative atmosphere of the painted landscape."
+  },
+  "asset_type": "location_loop",
+  "bible": "gouache",
+  "notes": "video bake-off; see docs/image-animation-tools-analysis.md"
+}
