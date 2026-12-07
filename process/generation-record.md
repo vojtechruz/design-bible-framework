@@ -33,7 +33,9 @@ and audit why an image looks the way it does.
 
 `asset_type`, `canon_id` and `bible_version` are filled by hand or by a project skill after
 generation; the script leaves them out. `notes` records rejected variants, post-processing
-done, or why this variant won.
+done, or why this variant won. A take fixed by edits may carry `previous_take` (the prompt
+and notes of the take it replaced and why that one was rejected, nested for a longer chain),
+so the history survives without committing rejected files.
 
 ## Rules
 

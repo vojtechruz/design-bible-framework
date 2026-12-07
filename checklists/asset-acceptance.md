@@ -11,6 +11,9 @@ steps 10-production allows). Note the outcome in the record's `notes`.
 - [ ] No text, letters, numbers, logos, watermarks, signatures.
 - [ ] No recognisable protected entity or signature design.
 - [ ] If the subject is a canon object: every detail listed in its canon entry matches.
+- [ ] Open or moving parts (drawers, doors, lids, hatches) come out of their own opening and
+      recede to the same vanishing point as the object, on the right side of the eye level
+      (10, lessons).
 
 ## Style
 

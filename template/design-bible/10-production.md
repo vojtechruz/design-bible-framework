@@ -72,6 +72,22 @@ Examples, not rules; a bible decides its own answers.
   gets its own structure ("on a free-standing pillar, dark wall between it and the right edge").
   Accept the tolerance or move the region after generation; regenerating for exact placement
   cost two or three takes.
+- **Fixing an accepted take** (rpg-engine, 2026-12-08): fix a defect as an *edit* of the
+  take (the current image as reference, "keep everything else exactly as it is", then only
+  what changes), not by regenerating from scratch, so the accepted style, light and
+  composition stay. Ask for two variants and pick; one variant often drops what the prompt did
+  not repeat (handwritten labels went blank), so restate what must stay. Keep the chain of
+  rejected takes and why in the record (`previous_take`).
+- **Open parts of objects** (rpg-engine, 2026-12-08, a card-index cabinet, four edits): a
+  pulled-out drawer, an open door, lid or hatch comes out bolted on beside the grid, at the
+  wrong height, or in a perspective of its own. Name the opening it belongs to ("second row,
+  second column", same size as its neighbours, between the same rails), **the eye level**
+  ("around the third row") and what follows from it (above the eye level the part is seen
+  from below: its receding top edge rises towards the viewer and a pulled-out front sits a
+  little higher than its opening, never lower; below the eye level the opposite), and point
+  at a part of the picture that already recedes correctly ("like the drawer ajar at the top
+  right"). "Parallel to the cabinet's edges" alone did not fix a drawer drawn as seen from
+  above; naming the eye level and the slope did.
 - **Icon sheets**: a 3 x 2 sheet at 1024 x 1024 cut into 64 px tiles held across three
   settings; a 2 x 2 sheet for families of four. Run the alpha threshold on every transparent
   render; the model leaves a faint fringe outside the shapes.

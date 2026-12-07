@@ -5,7 +5,13 @@ built from; when it updates, every topic added since must be decided (see `adopt
 
 ## Unreleased
 
-Tools only, no new topics.
+Tools and lessons only, no new topics.
+
+- 10 *Lessons from adopting games* (rpg-engine, 2026-12-08): fixing an accepted take as an
+  edit with two variants, and how to prompt open parts of objects (the opening they belong
+  to, the eye level, the slope of their receding edges). Acceptance checklist: one item for
+  open parts. `process/generation-record.md`: optional `previous_take` for a take fixed by
+  edits.
 
 - `tools/generate_audio.py`: Stable Audio 3 API (music and fallback SFX), explicit seed always
   recorded, `--n` variants on consecutive seeds, `--dry-run`, `--balance`, `.gen.json` per
