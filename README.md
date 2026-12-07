@@ -19,12 +19,13 @@ Games using it: `rpg-engine`, `northward`, `drd-game` (see [adoption.md](adoptio
 | `template/design-bible/` | Copy into a game as `docs/design-bible/`. Numbered chapters 00–11, `tokens.yaml`, `style-block.md`, `audio-style-block.md`, `canon/`. |
 | `checklists/topics.md` | Every topic a bible must mark *decided*, *n/a* or *deferred*. The gap finder. |
 | `checklists/asset-acceptance.md` | What to check before an image enters the game. |
-| `defaults/asset-types.yaml` | Predefined asset types: images (portrait, item, location, map, enemy, UI, icons) with sizes, cropping and background rules; audio (music, stinger, ambience, sfx, UI sound, voice line) with length, loop and loudness rules. Bibles inherit and override. |
+| `defaults/asset-types.yaml` | Predefined asset types: images (portrait, item, location, map, scene, enemy, UI, icons) with sizes, cropping and background rules; audio (music, stinger, ambience, sfx, UI sound, voice line) with length, loop and loudness rules. Bibles inherit and override. |
 | `process/calibration.md` | How to find a style: hypothesis, test set, pick samples, then write the definition from them. |
 | `process/propagation.md` | What happens when one game discovers a new need (tooltips, drag and drop, a new asset type). |
 | `process/generation-record.md` | Schema of the `<asset>.gen.json` sidecar written next to every generated image or sound. |
 | `adoption.md` | Matrix topic × game: which bible has adopted which framework topic and version. |
 | `tools/generate.py` | Image generation via OpenAI Images API, stdlib only, writes the generation record. No audio tool yet. |
+| `tools/cut-icon-sheet/` | Alpha threshold for transparent renders and icon sheet cutter with a record per tile (Pillow). |
 | `.claude/skills/design-bible/` | Skill for Claude Code: how to create, extend and audit a bible, and how to run propagation. |
 | `CHANGELOG.md`, `VERSION` | Framework versions. A bible records the version it was built from. |
 

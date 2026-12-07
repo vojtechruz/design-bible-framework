@@ -15,6 +15,12 @@ listed under `asset_types` as well.
   how many variants per subject, where the files live and how they are named.
 - Which types share a camera or lighting so they can sit side by side (items next to portraits
   in an inventory, enemies next to the party in combat).
+- **Scene paintings** (`scene`, 0.4.0): whether panel screens (title, settings, prologue,
+  chapter breaks) sit on a full-bleed painting, which screens use one, where the panel sits and
+  therefore which region of the painting stays quiet, and whether each screen draws from a pool.
+- **Shipped files** (0.4.0): the format and pixel size the game actually loads per type, as
+  opposed to the generation size; whether the generator's master is committed or only the
+  record that can regenerate it; what the game shows when a declared file is missing.
 
 ## Prose
 

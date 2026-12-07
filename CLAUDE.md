@@ -20,6 +20,7 @@ it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward
   never fork.
 - Audio has no generator in `tools/` yet. Records for sounds follow `process/generation-record.md`
   (audio section) and are written by the game's script or by hand; do not invent a tool.
+- `tools/cut-icon-sheet/` needs Pillow; it is post-processing, not generation.
 - `tools/generate.py` is stdlib-only and must run on Windows and Linux. It reads the API key
   from `OPENAI_API_KEY` or `<Dropbox>/.secrets/openai.json`; never print or copy the key.
 - Commit only when the author asks.

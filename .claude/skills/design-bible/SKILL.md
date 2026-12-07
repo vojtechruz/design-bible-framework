@@ -52,7 +52,11 @@ submodule). A game's bible is `docs/design-bible/` in the game repo. Everything 
    `<Dropbox>/.secrets/openai.json`; never print it.
 6. Check the result with Read against `checklists/asset-acceptance.md`. Fix by editing the
    subject prompt and regenerating; small fixes: pass the result as first `--ref` and describe
-   only the change. After three failed rounds show what you have and ask.
+   only the change. After three failed rounds show what you have and ask. A refused weapon,
+   wound or document: see template 10, "Lessons from adopting games" (antique-object register).
+   Transparent renders: run `tools/cut-icon-sheet/alpha_threshold.py`; icon sheets: cut them
+   with `tools/cut-icon-sheet/cut_icon_sheet.py` (one record per tile). Ship in the format and
+   size of the type's `shipped` field.
 7. Keep the image and its `.gen.json` together; add `asset_type`, `canon_id`, `bible_version`
    and `notes` to the record. Drafts stay in the scratchpad. If the image becomes canon, add it
    to the canon index. Commit only when the user asks.

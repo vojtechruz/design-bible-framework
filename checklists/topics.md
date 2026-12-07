@@ -31,6 +31,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] V23 Illustration meets UI (05)
 - [ ] V24 Spacing scale and decoration budget (05)
 - [ ] V25 Empty, loading, error visuals (05)
+- [ ] V26 Scene paintings behind panel screens: which screens, quiet region, pools (03, 06)
 
 ## UX
 
@@ -92,3 +93,6 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] P09 Calibration round done and documented (process/calibration.md)
 - [ ] P10 `framework_version` recorded; adoption.md row exists
 - [ ] P11 Per-type style exceptions declared inside the style block, or none (10)
+- [ ] P12 Shipped format and size per type; masters committed or not; missing-file fallback (03, 10)
+- [ ] P13 Refusal wording per sensitive subject (weapons, wounds, documents) (10)
+- [ ] P14 Objects at decided positions: placement order and tolerance for interactive regions (10)

@@ -3,6 +3,24 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.4.0 — 2026-12-07
+
+What rpg-engine learnt in its first full image round (every asset type, three settings) and
+the `scene` type it shares with northward.
+
+- Default asset type `scene` (full-bleed painting behind a panel screen, quiet region for the
+  panel, pools per screen, WebP q85); topic V26; *Decide* bullet in template `03-asset-types.md`.
+- `shipped` field on the image defaults (paintings WebP q85 at 1536 px, portraits and enemies
+  512 px PNG, items 256 px PNG, icons 64 px tiles); topic P12; *Decide* bullets in 03 and 10.
+- `tools/cut-icon-sheet/`: alpha threshold for transparent renders and an icon sheet cutter
+  writing a `.gen.json` per tile (Pillow); referenced from template 10, README, CLAUDE.md and
+  the skill.
+- Template 10: *Decide* bullets for refusals by the image API (P13) and objects at decided
+  positions (P14); new section "Lessons from adopting games" with the antique-object register
+  for weapons, blank documents, the 0.05 to 0.1 placement tolerance and icon sheet layouts.
+- `adoption.md`: V26 origin rpg-engine and northward; P12 to P14 origin rpg-engine; pending
+  elsewhere.
+
 ## 0.3.0 — 2026-12-06
 
 Per-type style exceptions inside the style block (origin: drd-game calibration, where icons are

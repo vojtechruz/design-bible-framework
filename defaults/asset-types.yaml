@@ -1,6 +1,8 @@
 # Default asset types. A bible inherits a type by name in its tokens.yaml and overrides fields.
 # Sizes are generation sizes for gpt-image models (1024x1024, 1536x1024, 1024x1536); the game
 # downsizes at build time. `composition` is prompt text appended after the subject.
+# `shipped` is the recommended file the game loads (0.4.0, origin rpg-engine): paintings as WebP
+# quality 85 at the generation size, figures and objects as PNG downsized; a bible overrides it.
 
 portrait:
   purpose: character or NPC face for lists, dialogue and the party panel
@@ -11,6 +13,7 @@ portrait:
   display_sizes: [48, 96, 256]
   variants_per_subject: 1
   forbid: [text, frames, multiple people, props covering the face]
+  shipped: { format: png, px: 512 }
   folder: assets/portraits
   name: "portrait-<subject>.png"
 
@@ -22,6 +25,7 @@ item:
   composition: "single object centred, slight three-quarter top-down view, no hands, no scene, generous margin"
   display_sizes: [32, 64, 128]
   forbid: [text, hands, shadows on ground unless the bible says so]
+  shipped: { format: png, px: 256 }
   folder: assets/items
   name: "item-<subject>.png"
 
@@ -33,6 +37,7 @@ location:
   composition: "wide establishing shot, horizon at one third, no characters unless stated"
   display_sizes: [480, 960, 1536]
   forbid: [text, UI elements, borders]
+  shipped: { format: webp, quality: 85, px: 1536 }
   folder: assets/locations
   name: "location-<subject>.png"
 
@@ -43,6 +48,7 @@ map:
   background: scene
   composition: "top-down or oblique map view, consistent scale, no labels"
   forbid: [text, compass with letters, legends]
+  shipped: { format: webp, quality: 85, px: 1536 }
   folder: assets/maps
   name: "map-<subject>.png"
 
@@ -54,6 +60,7 @@ enemy:
   composition: "full body, three-quarter view, readable silhouette, facing left, generous margin"
   display_sizes: [64, 128, 384]
   forbid: [text, scenery, multiple creatures]
+  shipped: { format: png, px: 512 }
   folder: assets/enemies
   name: "enemy-<subject>.png"
 
@@ -66,8 +73,24 @@ icon:
   display_sizes: [16, 24, 32]
   sheet: true               # may be generated as a grid and cut; see 04-iconography
   forbid: [text, gradients unless the bible says so, perspective]
+  shipped: { format: png, px: 64 }   # tiles cut from the sheet with tools/cut-icon-sheet
   folder: assets/icons
   name: "icon-<family>-<subject>.png"
+
+scene:
+  purpose: full-bleed painting behind a panel screen (title, settings, prologue, chapter breaks)
+  inherit: location           # same camera family and medium as location
+  size: 1536x1024
+  aspect: "3:2"
+  background: scene
+  composition: "wide shot, people allowed, the subject in the left two thirds, the right third kept quiet (sky, fog, water, a dark wall) so a panel can cover it, no text"
+  quiet_region: right_third   # where the one panel sits; the subject prompt names what fills it
+  pools: per_screen           # a list of images per screen, one drawn per opening
+  display: full-bleed, cropped to the viewport (object-position keeps the subject visible)
+  forbid: [text, UI elements, borders, the subject inside the quiet region]
+  shipped: { format: webp, quality: 85, px: 1536 }
+  folder: assets/scenes
+  name: "scene-<screen>-<subject>.webp"
 
 ui_frame:
   purpose: panel frames, borders, dividers, button skins
