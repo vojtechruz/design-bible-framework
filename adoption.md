@@ -11,7 +11,7 @@ has not looked), `origin` (the game that brought the topic in).
 | Game | Repo | Bible path | framework_version | Bible status |
 | --- | --- | --- | --- | --- |
 | rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` (engine layer) + `docs/design-bible/universes/<id>/` (one skin per universe: lovecraft, drift, gaslight) | 0.4.0 | calibrated (adopted 2026-12-06; engine layer decided, lovecraft and drift skins calibrated the same day; audio decided on paper, audio calibration deferred; 0.4.0 topics are its own, first full image round 2026-12-07) |
-| northward | `C:\projects\northward` | `docs/design-bible/` | 0.3.0 | calibrated (round 1, 2026-12-06; audio deferred) |
+| northward | `C:\projects\northward` | `docs/design-bible/` | 0.5.0 | calibrated (round 1, 2026-12-06; 0.4.0 and 0.5.0 topics decided 2026-12-07; audio deferred) |
 | drd-game | `C:\projects\drd-game` | `docs/design-bible/` | 0.5.0 | calibrated (round 1, 2026-12-06; 0.4.0 and 0.5.0 topics decided 2026-12-07; audio deferred) |
 
 ## Topics added after 0.1.0
@@ -36,9 +36,9 @@ Topics in 0.1.0 are covered by the bible's own topic list. Every later topic get
 | A14 | 0.2.0 | framework (author request) | pending | adopted (deferred) | adopted (deferred) |
 | P11 | 0.3.0 | drd-game (icons as ink line under gouache) | pending | adopted (icons as pen-and-ink under oil) | origin, adopted |
 | V26 | 0.4.0 | rpg-engine and northward (title and settings scenes) | origin, adopted | origin, adopted | adopted (deferred until the first main-menu painting) |
-| P12 | 0.4.0 | rpg-engine (shipped sizes, first full image round) | origin, adopted | pending | adopted (framework defaults; build step not written) |
-| P13 | 0.4.0 | rpg-engine (antique-object register for weapons) | origin, adopted | pending | adopted (antique-object register as starting wording) |
-| P14 | 0.4.0 | rpg-engine (hotspot objects placed by the prompt) | origin, adopted | pending | adopted (n/a) |
-| V27 | 0.5.0 | framework (author request; image-to-video research and bake-off 2026-12-07) | pending | pending | adopted (ambience everywhere, loop on menu and opted-in locations) |
-| U28 | 0.5.0 | framework (author request; same) | pending | pending | adopted |
-| P15 | 0.5.0 | framework (author request; same) | pending | pending | adopted (fal, Kling 2.6 Pro loops, Kling 3.0 portraits and open fire) |
+| P12 | 0.4.0 | rpg-engine (shipped sizes, first full image round) | origin, adopted | adopted (framework defaults; masters not committed) | adopted (framework defaults; build step not written) |
+| P13 | 0.4.0 | rpg-engine (antique-object register for weapons) | origin, adopted | adopted (deferred until the first refusal) | adopted (antique-object register as starting wording) |
+| P14 | 0.4.0 | rpg-engine (hotspot objects placed by the prompt) | origin, adopted | adopted (n/a) | adopted (n/a) |
+| V27 | 0.5.0 | framework (author request; image-to-video research and bake-off 2026-12-07) | pending | adopted (ambience everywhere, loops on title pool and listed locations) | adopted (ambience everywhere, loop on menu and opted-in locations) |
+| U28 | 0.5.0 | framework (author request; same) | pending | adopted | adopted |
+| P15 | 0.5.0 | framework (author request; same) | pending | adopted (fal, Kling 2.6 Pro loops, Kling 3.0 open fire and water) | adopted (fal, Kling 2.6 Pro loops, Kling 3.0 portraits and open fire) |
