@@ -1,6 +1,6 @@
 # 03 Asset types
 
-Every image in the game belongs to exactly one asset type. Types are predefined in
+Every image and motion asset in the game belongs to exactly one asset type. Types are predefined in
 `framework/defaults/asset-types.yaml`; this chapter lists which ones the game uses and what it
 overrides. Audio asset types (`music_track`, `stinger`, `ambience`, `sfx`, `ui_sound`,
 `voice_line`) come from the same file; which of them the game uses is decided in 11 and
@@ -21,6 +21,13 @@ listed under `asset_types` as well.
 - **Shipped files** (0.4.0): the format and pixel size the game actually loads per type, as
   opposed to the generation size; whether the generator's master is committed or only the
   record that can regenerate it; what the game shows when a declared file is missing.
+- **Motion types** (0.5.0): which of `location_ambience` (shader recipe over the untouched
+  still), `location_loop` (image-to-video living painting), `location_settle` (one-shot clip
+  ending on the still), `location_layers` (parallax planes) and `depth_map` the game uses, on
+  which stills (title, selected locations, every location), and what each kind falls back to
+  under reduced motion. A motion asset is a derivative of one committed still and carries its
+  hash in the file name; the default policy is shader ambience everywhere and video only where
+  the bible names the screen (09 decides the budget, 10 the production).
 
 ## Prose
 

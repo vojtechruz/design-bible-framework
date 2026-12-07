@@ -1,6 +1,6 @@
 ---
 game: <game name>
-framework_version: 0.2.0
+framework_version: 0.5.0
 status: draft            # draft | calibrated | stable
 last_updated: YYYY-MM-DD
 ---

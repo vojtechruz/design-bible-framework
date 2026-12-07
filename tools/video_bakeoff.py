@@ -404,6 +404,19 @@ def write_record(man, job, clip, result):
         "asset_type": "location_loop",
         "bible": job["bible"],
         "notes": "video bake-off; see docs/image-animation-tools-analysis.md",
+        # motion block per process/generation-record.md (0.5.0); a bake-off clip is raw, so no
+        # loop or encode yet; metrics are filled by `score` into scores.json, not here
+        "motion": {
+            "kind": "loop",
+            "source_still_sha256": job["still_sha256"],
+            "end_frame": "end_image_url" in job["payload"],
+            "duration_s": job["duration_s"],
+            "loop": {"method": "none"},
+            "post_processing": [],
+            "reduced_motion_fallback": "poster",
+            "license": {"terms_url": "https://fal.ai/terms", "terms_date": dt.date.today().isoformat(),
+                        "plan": "fal pay-as-you-go", "commercial_ok": None, "provenance_marks": "unknown"},
+        },
     }
     Path(str(clip) + ".gen.json").write_text(json.dumps(rec, indent=2, ensure_ascii=False), encoding="utf-8")
 

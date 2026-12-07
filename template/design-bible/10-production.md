@@ -39,6 +39,17 @@ How images get made, recorded, named, stored and accepted.
 - **Placed objects** (0.4.0): when the game places interactive regions (hotspots) on an image,
   whether positions are set after generation or the prompt places objects at positions decided
   first, and the tolerance accepted.
+- **Motion production** (0.5.0): for each motion kind the game uses (03, 09), the tool and
+  model (image-to-video service and exact model string, shader runtime and recipe library,
+  depth model and checkpoint licence), the prompt recipe for clips (the style block plus a
+  static-camera sentence and the one element that moves; whether the still is passed as the
+  last frame too, which pins the motion down, or only as the first frame, which frees fire and
+  water but needs review), the loop and encode post-processing (ffmpeg xfade overlap, colour
+  match, VP9 + H.264 commands, poster from the encoded stream), what the motion record holds
+  (`process/generation-record.md`, *Motion*), where the raw download is kept, and the licence
+  line per vendor (terms URL and date, plan, commercial use, provenance marks recorded).
+  `framework/tools/video_bakeoff.py` runs a comparison of models on the game's own stills and
+  writes the records and metrics; run it before choosing a model for a new style.
 
 ## Lessons from adopting games
 
@@ -64,6 +75,15 @@ Examples, not rules; a bible decides its own answers.
 - **Icon sheets**: a 3 x 2 sheet at 1024 x 1024 cut into 64 px tiles held across three
   settings; a 2 x 2 sheet for families of four. Run the alpha threshold on every transparent
   render; the model leaves a faint fringe outside the shapes.
+- **Image-to-video on painted stills** (framework bake-off, 2026-12-07, 64 clips on gouache
+  and oil stills, `docs/image-animation-tools-analysis.md`): passing the still as first *and*
+  last frame keeps the painting (SSIM 0.93 to 0.97 against the still) but pins the motion
+  down; prompt strength, `cfg_scale` and a 10 s duration change nothing. Kling 2.6 Pro kept
+  the brushwork best and still moved water and fog; Kling 3.0 was the steadiest for portraits
+  (blink, breath); dropping the end frame freed candle, torch and stream motion indoors at
+  the cost of a loop seam (xfade) and, outdoors, invented objects. Wan 3.0 over-animated and
+  shifted contrast, MiniMax H3 softened the strokes, Luma reframed. Every clip darkened by 2
+  to 3 luma levels, so the poster must come from the encoded clip, not from the still.
 
 ## Prose
 
@@ -71,6 +91,7 @@ Examples, not rules; a bible decides its own answers.
 
 ## Machine block
 
-`tokens.yaml` → `production` (tool, model, folders per asset type, name pattern) and
-`asset_types.<type>.shipped` (format and size the game loads).
+`tokens.yaml` → `production` (tool, model, folders per asset type, name pattern),
+`asset_types.<type>.shipped` (format and size the game loads) and `production.motion` (service,
+model per kind, end-frame policy, loop method, encode preset).
 Generation record schema: `framework/process/generation-record.md`.

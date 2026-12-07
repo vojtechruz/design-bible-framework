@@ -3,6 +3,32 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.5.0 — 2026-12-07
+
+Living stills: motion derived from a committed painting, decided by the author after the
+research and the two-round image-to-video bake-off in `docs/image-animation-tools-analysis.md`.
+
+- Five motion asset types in `defaults/asset-types.yaml`: `location_ambience` (shader recipe
+  over the untouched still, no pixels generated), `location_loop`, `location_settle`,
+  `location_layers`, `depth_map`; each names its source still by hash in the file name and a
+  reduced-motion fallback that is never "nothing".
+- `process/generation-record.md`: *Motion* section with the `motion` block (source hashes,
+  loop method, encode, outputs, metrics, licence line) and per-kind rules.
+- Topics V27 (which kinds on which stills; 03, 09), U28 (motion budget, quality setting,
+  fallbacks, still-to-video join; 09), P15 (motion production: tool and model per kind,
+  end-frame policy, loop and encode post-processing, record, vendor terms; 10); *Decide*
+  bullets in templates 03, 09 and 10; `tokens.yaml → motion.living_stills` and commented
+  motion types under `asset_types`; `production.motion` named in 10.
+- Template 10, lessons: what the bake-off showed about painted stills (end frame pins motion,
+  Kling 2.6 Pro and 3.0 roles, open-ended clips for fire and water, 2 to 3 levels of darkening).
+- `checklists/asset-acceptance.md`: *Motion* section.
+- `tools/video_bakeoff.py`: manifest-driven comparison of image-to-video models on a game's
+  own stills via fal.ai (submit, fetch, ffmpeg metrics, contact sheet, frame grids), writing
+  a record per clip; stdlib plus ffmpeg. Evidence of the 2026-12-07 run under
+  `docs/bakeoff/2026-12-07-image-to-video/`.
+- `adoption.md`: V27, U28, P15 pending for all three games.
+
+
 ## 0.4.0 — 2026-12-07
 
 What rpg-engine learnt in its first full image round (every asset type, three settings) and

@@ -180,3 +180,83 @@ voice_line:
   forbid: [music, sound effects, imitation of a real person without consent]
   folder: assets/audio/voice/<speaker>
   name: "voice-<speaker>-<line-id>.<format>"
+
+# --- Motion types (chapters 03, 09, 10; added 0.5.0 after the image-to-video bake-off of
+# 2026-12-07, see docs/image-animation-tools-analysis.md). A motion asset is a derivative of one
+# committed still (`location` or `scene`): its record points to the still by path and sha256,
+# and its file name carries the first eight hex digits of that hash, so a regenerated still
+# orphans its motion assets visibly. `reduced_motion` is what the game shows when the player
+# or the OS asks for reduced motion; it is never "nothing".
+
+location_ambience:
+  purpose: idle motion on a location or scene still without generating pixels (water shimmer, heat haze, fog drift, candle glow, embers, dust)
+  source: [location, scene]
+  pipeline: runtime-shader      # PixiJS 8 filters and particles over the untouched still; no file is generated
+  period_s: 6                   # one master period; every oscillation is an integer fraction of it, so the loop is exact
+  masks: optional               # per-element masks (water, smoke, foliage, flame) and an optional flow map; PNG, same size as the still
+  shipped: { format: none }     # the still itself plus a recipe entry in the game's data
+  reduced_motion: still
+  forbid: [motion that changes the painting's shapes, more than one recipe per still without a reason, timers not tied to the master period]
+  folder: assets/locations/motion
+  name: "<scene>__<stillhash8>__ambience[-<variant>].json"   # the recipe record; masks sit next to it as <scene>__<stillhash8>__mask-<element>.png
+
+location_loop:
+  purpose: seamless "living painting" loop for a hero still (title, selected locations) from image-to-video
+  source: [location, scene]
+  pipeline: image-to-video      # same still as first and last frame unless the bible says otherwise (10)
+  duration_s: 5
+  fps: 24
+  resolution: 720p
+  audio: false
+  loop: xfade                   # xfade | pingpong | native | none; overlap seconds in the record
+  formats: [webm, mp4]          # VP9 + H.264, BT.709 limited range, muted, poster and last frame extracted from the encoded stream
+  budget_kb: 1024               # per 5 to 6 s loop; one decoding loop on screen at a time
+  shipped: { format: webm, fallback: mp4, poster: webp }
+  reduced_motion: poster
+  forbid: [camera movement, new objects or people, morphing of painted shapes, audio, text, watermark visible]
+  folder: assets/locations/motion
+  name: "<scene>__<stillhash8>__loop[-<variant>].<ext>"
+
+location_settle:
+  purpose: one-shot clip that starts from a still (or from motion) and ends exactly on the committed still, played once on screen entry or on an event
+  source: [location, scene]
+  pipeline: image-to-video      # last frame = the still; first frame = the still or the previous state
+  duration_s: 4
+  fps: 24
+  resolution: 720p
+  audio: false
+  loop: none
+  formats: [webm, mp4]
+  budget_kb: 1024
+  shipped: { format: webm, fallback: mp4, poster: webp }
+  reduced_motion: still         # the end state, shown at once
+  forbid: [camera movement, new objects or people, ending on anything but the still, audio]
+  folder: assets/locations/motion
+  name: "<scene>__<stillhash8>__settle-<event>.<ext>"
+
+location_layers:
+  purpose: 2.5D parallax of a location, a background plate and a few foreground planes moved by pointer or gyro
+  source: [location, scene]
+  pipeline: generate-layers     # plate and elements generated separately with generate.py, never cut out of a finished painting
+  layers: [3, 5]                # count range including the plate
+  depth_ladder: [0.1, 0.3, 0.5, 0.7]   # depth factor per plane, back to front; the plate is 0
+  max_offset_px: 24             # at the canvas size, before the quality setting scales it
+  formats: [webp]
+  shipped: { format: webp, quality: 85, px: 1536 }
+  reduced_motion: still         # the flattened composite, or the plate with the planes at rest
+  forbid: [hallucinated fills behind cut-outs, planes that cross each other, text]
+  folder: assets/locations/motion
+  name: "<scene>__<stillhash8>__layer-<index>-<name>.webp"
+
+depth_map:
+  purpose: single-channel depth of a still for a fake-3D displacement pass on a hero scene
+  source: [location, scene]
+  pipeline: depth-model         # Depth Anything V2 Small (Apache-2.0, browser or build step) or DA3-Mono-Large offline; checkpoint licence must allow commercial use
+  bit_depth: 16
+  blur_px: 4                    # softened before use so painted edges do not tear
+  formats: [png]
+  shipped: { format: png, px: 1536 }
+  reduced_motion: still
+  forbid: [non-commercial checkpoints, depth from a cropped or resized copy of the still]
+  folder: assets/locations/motion
+  name: "<scene>__<stillhash8>__depth.png"

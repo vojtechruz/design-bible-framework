@@ -1074,7 +1074,10 @@ follow these.
 7. **Invisible watermarks and Content Credentials are fine**; the `motion` record flags
    them per clip and nothing is stripped.
 8. **Framework changes now**: the five asset types and the `motion` record block go into
-   the framework (next version), both game bibles adopt them.
+   the framework (next version), both game bibles adopt them. Done in framework 0.5.0
+   (2026-12-07): `defaults/asset-types.yaml`, `process/generation-record.md` (*Motion*),
+   topics V27 / U28 / P15, templates 03, 09, 10, `tokens.yaml → motion.living_stills`,
+   acceptance checklist; adoption pending in all three games.
 
 Still open: whether fal retains a training licence; Kling-via-Runway terms; everything
 listed under gaps in the sections above.

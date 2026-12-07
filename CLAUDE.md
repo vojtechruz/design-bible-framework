@@ -21,6 +21,13 @@ it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward
 - Audio has no generator in `tools/` yet. Records for sounds follow `process/generation-record.md`
   (audio section) and are written by the game's script or by hand; do not invent a tool.
 - `tools/cut-icon-sheet/` needs Pillow; it is post-processing, not generation.
+- `tools/video_bakeoff.py` is stdlib plus ffmpeg on PATH. It reads the fal.ai key from `FAL_KEY` or
+  `<Dropbox>/.secrets/fal.json`; never print or copy the key. It spends money per clip: show the
+  `--dry-run` estimate and wait for the author before `run`. Clips go to a gitignored `scratch/`;
+  only manifests, metrics, records and small review images are committed under `docs/bakeoff/`.
+- Motion assets (loops, settle clips, layers, depth maps, shader recipes) are derivatives of a
+  committed still: record them per `process/generation-record.md` (*Motion*), hash of the still in
+  the file name, reduced-motion fallback always defined.
 - `tools/generate.py` is stdlib-only and must run on Windows and Linux. It reads the API key
   from `OPENAI_API_KEY` or `<Dropbox>/.secrets/openai.json`; never print or copy the key.
 - Commit only when the author asks.

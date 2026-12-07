@@ -32,6 +32,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] V24 Spacing scale and decoration budget (05)
 - [ ] V25 Empty, loading, error visuals (05)
 - [ ] V26 Scene paintings behind panel screens: which screens, quiet region, pools (03, 06)
+- [ ] V27 Living stills: which motion kinds (ambience, loop, settle, layers, depth map) on which stills and screens (03, 09)
 
 ## UX
 
@@ -62,6 +63,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] U25 Reduced motion and timing controls (09)
 - [ ] U26 Screen reader scope, alt text source (09)
 - [ ] U27 Motion language (09)
+- [ ] U28 Motion budget: one decoding loop per screen, clip size cap, quality setting and target devices, reduced-motion fallbacks, still-to-video join (09)
 
 ## Audio
 
@@ -96,3 +98,4 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] P12 Shipped format and size per type; masters committed or not; missing-file fallback (03, 10)
 - [ ] P13 Refusal wording per sensitive subject (weapons, wounds, documents) (10)
 - [ ] P14 Objects at decided positions: placement order and tolerance for interactive regions (10)
+- [ ] P15 Motion production: tool and model per kind, end-frame policy and prompt recipe, loop and encode post-processing, motion record and vendor licence line (10)

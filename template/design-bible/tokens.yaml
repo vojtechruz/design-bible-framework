@@ -54,6 +54,12 @@ asset_types:
   music_track: { inherit: music_track }
   sfx: { inherit: sfx }
   ui_sound: { inherit: ui_sound }
+  # motion types (0.5.0): list only the kinds the game uses, see 03 and 09
+  # location_ambience: { inherit: location_ambience }
+  # location_loop: { inherit: location_loop, duration_s: 5 }
+  # location_settle: { inherit: location_settle }
+  # location_layers: { inherit: location_layers }
+  # depth_map: { inherit: depth_map }
 
 icons:
   families: [stat, status, skill, item_category, map_marker, ui]
@@ -101,6 +107,16 @@ motion:
   durations_ms: { fast: 120, normal: 200, slow: 320 }
   easing: ease-out
   reduced_motion: respect
+  living_stills:              # 0.5.0, decided in 09; kinds from 03
+    default_kind: ambience    # ambience | none; what every location still gets without a decision
+    video_screens: []         # screens or location ids that get a location_loop, e.g. [title, tavern]
+    settle_events: []         # events that play a location_settle
+    parallax_scenes: []       # scenes rendered as location_layers
+    one_loop_per_screen: true
+    clip_budget_kb: 1024
+    quality_setting: { levels: [off, low, high], default: high }   # player-facing; off = stills only
+    tuned_for: ["desktop", "<one named tablet or phone>"]
+    fallback: { loop: poster, settle: end_still, ambience: still, layers: still }
 
 audio:
   mood: ["<adjective>", "<adjective>", "<adjective>"]

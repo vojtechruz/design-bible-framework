@@ -2,7 +2,8 @@
 
 Every generated image has a sidecar `<image>.gen.json` written by `tools/generate.py`. Every
 generated sound has the same sidecar, written by hand or by a project script until the
-framework has an audio tool. It is committed with the asset. Purpose: regenerate later with a better model or an updated style,
+framework has an audio tool. Every motion asset (a loop, settle clip, parallax layer, depth map
+or shader recipe derived from a still) has one too, see *Motion* below. It is committed with the asset. Purpose: regenerate later with a better model or an updated style,
 and audit why an image looks the way it does.
 
 ## Schema
@@ -63,3 +64,64 @@ audio (canon cue, voice sample) with hashes. Added fields:
 
 `speaker` and `text` are for voice lines (`text` is the exact spoken text). `post_processing`
 lists every step applied after generation so the file can be rebuilt from the raw output.
+
+## Motion
+
+Added in 0.5.0 for the motion asset types (`location_ambience`, `location_loop`,
+`location_settle`, `location_layers`, `depth_map`). Same schema with these differences and one
+added block. The source still is the parent: it appears in `refs` with `role`
+(`first_frame`, `last_frame`, `first_and_last_frame`, `plate`, `source_still`) and its sha256,
+and the first eight hex digits of that hash are in the file name. `tool` names the service or
+runtime (`fal-queue`, `runway-api`, `pixi-recipe`, `depth-anything-v2`), `model` the exact
+model string, `params` what that tool needs to reproduce the output (`prompt`,
+`negative_prompt`, `seed`, `duration`, `resolution`, `cfg_scale`, `end_image` true or false).
+`post_processing` lists every step after download. `usage` or `price_estimate_usd` records
+the cost.
+
+```json
+{
+  "asset_type": "location_loop",
+  "refs": [ { "path": "assets/locations/location-tavern.png", "sha256": "…", "role": "first_and_last_frame" } ],
+  "post_processing": ["drop duplicated last frame", "xfade loop 0.75 s", "colour match to still", "encode vp9 + h264"],
+  "motion": {
+    "kind": "loop",
+    "source_still_sha256": "…",
+    "duration_s": 5.0,
+    "fps": 24,
+    "first_frame_sha256": "…",
+    "last_frame_sha256": "…",
+    "loop": { "method": "xfade", "overlap_s": 0.75 },
+    "encode": { "ffmpeg": "7.1", "color": "bt709/tv", "commands": ["…vp9…", "…h264…"] },
+    "outputs": [
+      { "path": "assets/locations/motion/tavern__3f9a1c2e__loop.webm", "sha256": "…", "bytes": 812340, "codec": "vp9" },
+      { "path": "assets/locations/motion/tavern__3f9a1c2e__loop.mp4", "sha256": "…", "bytes": 1021877, "codec": "h264" },
+      { "path": "assets/locations/motion/tavern__3f9a1c2e__loop.poster.webp", "sha256": "…", "role": "poster" }
+    ],
+    "reduced_motion_fallback": "poster",
+    "metrics": { "ssim_first": 0.957, "ssim_min": 0.955, "step_yavg_median": 0.06, "seam_yavg": 0.77, "drift_y": -1.4 },
+    "license": { "terms_url": "https://fal.ai/terms", "terms_date": "2026-12-07", "plan": "fal pay-as-you-go", "commercial_ok": true, "provenance_marks": "unknown" }
+  }
+}
+```
+
+Per kind:
+
+- **`loop` and `settle`** (`location_loop`, `location_settle`): everything above; a settle has
+  `loop.method: none` and `motion.event` naming when it plays. `metrics` are the ffmpeg
+  measures from `tools/video_bakeoff.py score` against the source still (optional but
+  cheap; they are what the acceptance checklist reads).
+- **`ambience`** (`location_ambience`): no video. `tool: pixi-recipe`, `params.recipe`
+  (name and version of the shader recipe in the game), `params.period_s`, `params.amplitudes`
+  as playtested; masks and flow maps in `refs` with `role: mask-<element>` or `flow_map`;
+  `outputs` is the recipe JSON the game loads.
+- **`layers`** (`location_layers`): one record per layer. `motion.depth_factor`,
+  `motion.max_offset_px`, `motion.layer_index`; the plate's record is referenced with
+  `role: plate`. Each layer is generated through `tools/generate.py`, so the normal image
+  fields (`style`, `subject`, `prompt`) are present too.
+- **`depth_map`**: `model`, `params.checkpoint` and its licence (`license.checkpoint`, must
+  allow commercial use), `params.input_px`, `params.bit_depth`, `post_processing` with the blur.
+
+Rules: a motion asset whose source still is regenerated is orphaned (hash mismatch) and is
+regenerated or deleted in the same change; the raw download is kept under the game's
+`assets/motion/raw/` or in cold storage with its hash in `motion.raw_sha256`; vendor marks
+(C2PA, invisible watermarks) are recorded, never stripped.

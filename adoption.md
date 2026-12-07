@@ -39,3 +39,6 @@ Topics in 0.1.0 are covered by the bible's own topic list. Every later topic get
 | P12 | 0.4.0 | rpg-engine (shipped sizes, first full image round) | origin, adopted | pending | pending |
 | P13 | 0.4.0 | rpg-engine (antique-object register for weapons) | origin, adopted | pending | pending |
 | P14 | 0.4.0 | rpg-engine (hotspot objects placed by the prompt) | origin, adopted | pending | pending |
+| V27 | 0.5.0 | framework (author request; image-to-video research and bake-off 2026-12-07) | pending | pending | pending |
+| U28 | 0.5.0 | framework (author request; same) | pending | pending | pending |
+| P15 | 0.5.0 | framework (author request; same) | pending | pending | pending |
