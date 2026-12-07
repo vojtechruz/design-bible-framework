@@ -33,6 +33,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] V25 Empty, loading, error visuals (05)
 - [ ] V26 Scene paintings behind panel screens: which screens, quiet region, pools (03, 06)
 - [ ] V27 Living stills: which motion kinds (ambience, loop, settle, layers, depth map) on which stills and screens (03, 09)
+- [ ] V28 UI scale: design resolution, scalable unit, curve with floor and ceiling, player override (05)
 
 ## UX
 

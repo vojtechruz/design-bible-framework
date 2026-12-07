@@ -10,7 +10,7 @@ has not looked), `origin` (the game that brought the topic in).
 
 | Game | Repo | Bible path | framework_version | Bible status |
 | --- | --- | --- | --- | --- |
-| rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` (engine layer) + `docs/design-bible/universes/<id>/` (one skin per universe: lovecraft, drift, gaslight) | 0.5.0 | calibrated (adopted 2026-12-06; engine layer decided, lovecraft and drift skins calibrated the same day; audio decided on paper, audio calibration deferred; 0.4.0 topics are its own, first full image round 2026-12-07; 0.5.0 topics decided 2026-12-07) |
+| rpg-engine | `C:\projects\rpg-engine` | `docs/design-bible/` (engine layer) + `docs/design-bible/universes/<id>/` (one skin per universe: lovecraft, drift, gaslight) | 0.5.0 | calibrated (adopted 2026-12-06; engine layer decided, lovecraft and drift skins calibrated the same day; audio decided on paper, audio calibration deferred; 0.4.0 topics are its own, first full image round 2026-12-07; 0.5.0 topics decided 2026-12-07; V28 its own) |
 | northward | `C:\projects\northward` | `docs/design-bible/` | 0.5.0 | calibrated (round 1, 2026-12-06; 0.4.0 and 0.5.0 topics decided 2026-12-07; audio deferred) |
 | drd-game | `C:\projects\drd-game` | `docs/design-bible/` | 0.5.0 | calibrated (round 1, 2026-12-06; 0.4.0 and 0.5.0 topics decided 2026-12-07; audio deferred) |
 
@@ -40,5 +40,6 @@ Topics in 0.1.0 are covered by the bible's own topic list. Every later topic get
 | P13 | 0.4.0 | rpg-engine (antique-object register for weapons) | origin, adopted | adopted (deferred until the first refusal) | adopted (antique-object register as starting wording) |
 | P14 | 0.4.0 | rpg-engine (hotspot objects placed by the prompt) | origin, adopted | adopted (n/a) | adopted (n/a) |
 | V27 | 0.5.0 | framework (author request; image-to-video research and bake-off 2026-12-07) | adopted (ambience everywhere, loops on title pool and universe-named locations, none named yet) | adopted (ambience everywhere, loops on title pool and listed locations) | adopted (ambience everywhere, loop on menu and opted-in locations) |
+| V28 | 0.6.0 | rpg-engine (UI scale on big monitors) | origin, adopted (rem, 1920 px = 1:1, 1x to 1.75x, Settings override) | pending | pending |
 | U28 | 0.5.0 | framework (author request; same) | adopted | adopted | adopted |
 | P15 | 0.5.0 | framework (author request; same) | adopted (fal, Kling 2.6 Pro loops, Kling 3.0 open fire and water) | adopted (fal, Kling 2.6 Pro loops, Kling 3.0 open fire and water) | adopted (fal, Kling 2.6 Pro loops, Kling 3.0 portraits and open fire) |

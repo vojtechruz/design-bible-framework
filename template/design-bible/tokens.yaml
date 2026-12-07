@@ -79,6 +79,12 @@ typography:
   min_body: 14
 
 spacing: { unit: 4, scale: [4, 8, 12, 16, 24, 32, 48] }
+ui_scale:                       # example values; decide in 05
+  design_width: 1920            # tokens are 1:1 at this window width
+  unit: rem                     # sizes written in a unit the root value scales; hairlines stay px
+  min: 1.0                      # never below the platform default
+  max: 1.75
+  player_override: [auto, 100, 125, 150, 175]
 radius: { sm: 2, md: 4, lg: 8 }
 elevation: { levels: 3 }
 

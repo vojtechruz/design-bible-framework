@@ -13,6 +13,12 @@ How the interface looks (behaviour is in 06–08).
 - **Illustration meets UI**: how an image sits in a panel (hard crop, vignette, frame,
   feathered edge), whether UI chrome may overlap images, portrait frames.
 - **Spacing**: base unit and the spacing scale; gutter and panel padding.
+- **UI scale**: how the interface follows the window, like a game's resolution scaling: the
+  design resolution (the width at which tokens are 1:1), the unit sizes are written in so one
+  root value scales them all (which sizes stay fixed, such as hairlines), the scale curve and
+  its floor and ceiling, whether it may ever shrink below the platform default, and the
+  player's override (offered sizes, where it is kept). What JS-positioned UI (tooltips,
+  drag) must do to stay correct.
 - **Decoration budget**: how much ornament is allowed and where (headers only? frames?).
 - **Empty, loading and error visuals**: what an empty list, a loading panel and a broken image
   look like.

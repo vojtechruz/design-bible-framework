@@ -3,6 +3,16 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.6.0 — 2026-12-07
+
+UI scale, from rpg-engine: on a big monitor the player had to zoom the browser.
+
+- Topic V28 (05): how the interface follows the window like a game's resolution scaling:
+  design resolution, sizes in a unit one root value scales (hairlines fixed), curve with
+  floor and ceiling, never below the platform default, the player's override, what
+  JS-positioned UI must do. *Decide* bullet in template 05, `tokens.yaml -> ui_scale` example.
+- `adoption.md`: V28 adopted in rpg-engine (origin), pending for northward and drd-game.
+
 ## 0.5.0 — 2026-12-07
 
 Living stills: motion derived from a committed painting, decided by the author after the
