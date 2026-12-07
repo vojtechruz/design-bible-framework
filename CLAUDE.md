@@ -30,6 +30,7 @@ it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward
   the file name, reduced-motion fallback always defined.
 - `tools/generate.py` is stdlib-only and must run on Windows and Linux. It reads the API key
   from `OPENAI_API_KEY` or `<Dropbox>/.secrets/openai.json`; never print or copy the key.
+  `tools/generate_audio.py` is the same for sound (`STABILITY_API_KEY` or `stability.json`).
 - Commit only when the author asks.
 
 ## When working inside a game that uses this framework

@@ -3,6 +3,18 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## Unreleased
+
+Tools only, no new topics.
+
+- `tools/generate_audio.py`: Stable Audio 3 API (music and fallback SFX), explicit seed always
+  recorded, `--n` variants on consecutive seeds, `--dry-run`, `--balance`, `.gen.json` per
+  the Audio section of `process/generation-record.md`.
+- `tools/make_loop.py`: gapless loop from a generated cue (auto-cut of the model's fade-out,
+  4 s equal-power seam crossfade inside the file, Ogg Opus), preview and seam level check.
+  Lesson from northward's first cue: the model fades the last seconds out even when the
+  prompt says "no ending"; menu cues are prompted to start in their main body (no intro).
+
 ## 0.6.0 — 2026-12-07
 
 UI scale, from rpg-engine: on a big monitor the player had to zoom the browser.

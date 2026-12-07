@@ -1,8 +1,9 @@
 # Generation record
 
 Every generated image has a sidecar `<image>.gen.json` written by `tools/generate.py`. Every
-generated sound has the same sidecar, written by hand or by a project script until the
-framework has an audio tool. Every motion asset (a loop, settle clip, parallax layer, depth map
+generated sound has the same sidecar, written by `tools/generate_audio.py` (a loop made from it
+by `tools/make_loop.py` gets its own record with the source in `refs` and the steps in
+`post_processing`). Every motion asset (a loop, settle clip, parallax layer, depth map
 or shader recipe derived from a still) has one too, see *Motion* below. It is committed with the asset. Purpose: regenerate later with a better model or an updated style,
 and audit why an image looks the way it does.
 
