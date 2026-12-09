@@ -19,7 +19,10 @@ place it is implemented.
 - **Tooltips**: trigger (hover, focus, long press), delay, max size; **persistent tooltips**
   (pinned on click or key, closable, movable?); **hyperlinks inside tooltips** to other
   topics (rules, items, statuses) and how deep a chain may go; where tooltip content comes
-  from (one glossary source).
+  from (one glossary source); **lock and pin**: does resting on a tooltip lock it (it stops
+  being replaced by other triggers but still closes on leaving) and after how long, and how
+  pinning is shown and reached without a click on the trigger (a pin control, its dwell ring,
+  touch). The three games share one answer (`CHANGELOG.md`, U11 lock and pin).
 - **Undo and confirmation**: what can be undone, how long, and what is confirmed instead.
 - **Selection model**: single, multi, how selection is shown, what clears it.
 - **Empty, loading, error states**: what the player sees and can do.

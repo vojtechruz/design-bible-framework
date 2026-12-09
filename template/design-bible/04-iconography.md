@@ -16,6 +16,13 @@ generation is weakest here, so the rules are strict.
 - **Colour**: do icons use semantic colours (02) or stay monochrome with colour on the frame?
 - **States**: normal, hover, active, disabled, locked, cooldown. What changes.
 - **Source of truth**: generated as a sheet and cut, or one per icon? SVG or PNG?
+- **Inline placement** next to numbers: which families are *labels* (stand for the name of a
+  quantity: before the number, replacing the word or abbreviation, `[str] 2`) and which are
+  *units* (stand for a unit: after the number, like a currency sign, `70 [gold]`); never both
+  for one icon. Where a row or column already names the quantity in words, the icon precedes
+  the name and the value holds only the number. The full word stays in the tooltip and for
+  screen readers. Vertical alignment: an icon box in `em` centred on the digits
+  (`vertical-align: middle`), with a floor so it does not vanish in small type.
 
 ## Prose
 

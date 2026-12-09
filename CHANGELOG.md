@@ -5,7 +5,24 @@ built from; when it updates, every topic added since must be decided (see `adopt
 
 ## Unreleased
 
-Tools and lessons only, no new topics.
+Tools and lessons only, no new topics; U11 (tooltips) and V19 (icons, as V19a) gain one question.
+
+- V19a *Inline placement* (04), from drd-game, adopted by northward (2026-12-09): an icon next
+  to a number is a *label* (before the number, replaces the word) or a *unit* (after it, like a
+  currency sign), never both; rows that name the quantity keep the name after the icon; full
+  word in the tooltip and for screen readers; an `em` box centred on the digits with a floor.
+  10 *Lessons*: silhouettes at 16 px (what survives and what blurs).
+
+- U11 *Tooltips* (07), from northward and rpg-engine (2026-12-09): **lock and pin**. Shared
+  pattern of the three games: *preview* (300 ms, closes on leaving after a short grace),
+  *locked* after resting 1 s on the trigger or in the tooltip (not replaced by other triggers,
+  waits 500 ms for the pointer, still closes on leaving: the Paradox lock without having to
+  close every read tooltip by hand), *pinned* by a click on the trigger, a link, inside the
+  tooltip or on the pin (stays until ×, Escape or a press outside). Every unpinned tooltip
+  shows a pin top right, the only way to pin a button's tooltip and the clear one on touch;
+  a ring round it fills while the pointer rests and is full once locked; pinned, it becomes ×.
+  Mouse only, the keyboard pins with Enter on the trigger; reduced motion shows the ring's end
+  state. Reference implementation: rpg-engine `apps/game/src/app/tip/`.
 
 - 10 *Lessons from adopting games* (rpg-engine, 2026-12-08): fixing an accepted take as an
   edit with two variants, and how to prompt open parts of objects (the opening they belong

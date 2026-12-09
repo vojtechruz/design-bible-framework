@@ -88,6 +88,10 @@ Examples, not rules; a bible decides its own answers.
   at a part of the picture that already recedes correctly ("like the drawer ajar at the top
   right"). "Parallel to the cabinet's edges" alone did not fix a drawer drawn as seen from
   above; naming the eye level and the slope did.
+- **Silhouettes at 16 px** (drd-game, 2026-12-09, `currency` and `measure`, 16 icons): every
+  icon of a family needs a *different silhouette*, detail inside vanishes at 16 px. Motion arcs
+  and impact smudges blur away, a fist or a solid mass survives; two crossed blades read as a
+  guard (defence), not as an attack; a thin sword is a line at 16 px, a broad blade survives.
 - **Icon sheets**: a 3 x 2 sheet at 1024 x 1024 cut into 64 px tiles held across three
   settings; a 2 x 2 sheet for families of four. Run the alpha threshold on every transparent
   render; the model leaves a faint fringe outside the shapes.
