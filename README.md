@@ -22,6 +22,7 @@ Games using it: `rpg-engine`, `northward`, `drd-game` (see [adoption.md](adoptio
 | `defaults/asset-types.yaml` | Predefined asset types: images (portrait, item, location, map, scene, enemy, UI, icons) with sizes, cropping and background rules; audio (music, stinger, ambience, sfx, UI sound, voice line) with length, loop and loudness rules; motion derived from a still (shader ambience, loop, settle, parallax layers, depth map) with duration, loop, budget and reduced-motion fallback. Bibles inherit and override. |
 | `process/calibration.md` | How to find a style: hypothesis, test set, pick samples, then write the definition from them. |
 | `process/propagation.md` | What happens when one game discovers a new need (tooltips, drag and drop, a new asset type). |
+| `process/dev-console.md` | The developer console every game builds the same way: `/dev` quick start, the Backquote panel, `window.gameDev`, core command names, the DEV mark. |
 | `process/generation-record.md` | Schema of the `<asset>.gen.json` sidecar written next to every generated image, sound or motion asset (`motion` block for clips, layers, depth maps, shader recipes). |
 | `adoption.md` | Matrix topic × game: which bible has adopted which framework topic and version. |
 | `tools/generate.py` | Image generation via OpenAI Images API, stdlib only, writes the generation record. |

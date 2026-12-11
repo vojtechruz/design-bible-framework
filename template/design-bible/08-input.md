@@ -15,6 +15,10 @@
 - **Text input**: where the player types (names, notes, free-text actions), autocomplete,
   submit key.
 - **Conflicts**: how game shortcuts avoid browser shortcuts.
+- **Developer console**: the shared convention in `framework/process/dev-console.md` (key,
+  `/dev` quick start, `window.gameDev`, core command names, DEV mark) is fixed; decide the
+  game's own commands, what the state chips show, the default party and whether content has
+  named checkpoints.
 
 ## Prose
 

@@ -66,6 +66,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] U26 Screen reader scope, alt text source (09)
 - [ ] U27 Motion language (09)
 - [ ] U28 Motion budget: one decoding loop per screen, clip size cap, quality setting and target devices, reduced-motion fallbacks, still-to-video join (09)
+- [ ] U29 Developer console: on in development and by `?dev=1`; quick start `/dev`, Backquote panel, `window.gameDev`; core command names; DEV mark on touched games and saves; the game's own commands (08, process/dev-console.md)
 
 ## Audio
 

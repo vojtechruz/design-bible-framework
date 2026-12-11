@@ -3,9 +3,21 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
-## Unreleased
+## 0.7.0 — 2026-12-11
 
-Tools and lessons only, no new topics; U11 (tooltips) and V19 (icons, as V19a) gain one question.
+Developer console, from rpg-engine: one testing tool built the same way in every game. Also
+the tools and lessons gathered since 0.6.0; U11 (tooltips) and V19 (icons, as V19a) gain one
+question.
+
+- Topic U29 (08) and `process/dev-console.md`: the shared convention. On in a development
+  build and by `?dev=1`; quick start at `/dev` with a default party, a fixed seed and
+  `do=line;line`; a panel on the key left of 1 with completion, history and clickable state;
+  `window.gameDev` for scripts; core command names (`goto`, `time`, `give`, `take`, `money`,
+  `heal`, `roll`, `fight`, `win`, `free`, `end`); typos are errors with close matches; a
+  **DEV** mark on every touched game and save; looks outside the skin; commands as pure
+  functions in the core. The one topic where the framework fixes the answer: a bible adds its
+  own commands and never renames the shared ones. Reference implementation: rpg-engine.
+- `adoption.md`: U29 adopted in rpg-engine (origin), pending for northward and drd-game.
 
 - V19a *Inline placement* (04), from drd-game, adopted by northward (2026-12-09): an icon next
   to a number is a *label* (before the number, replaces the word) or a *unit* (after it, like a
