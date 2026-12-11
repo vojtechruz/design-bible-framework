@@ -3,6 +3,12 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.7.1 — 2026-12-11
+
+- U29, `process/dev-console.md`: a game the console touched autosaves into its own slot
+  (`autosave-dev`) and a quick start is touched from its first autosave on, so testing never
+  overwrites the player's autosave. Found in rpg-engine and drd-game the day the console landed.
+
 ## 0.7.0 — 2026-12-11
 
 Developer console, from rpg-engine: one testing tool built the same way in every game. Also

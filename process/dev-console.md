@@ -55,7 +55,9 @@ them, so new content needs no console work.
 matches, never a silent no-op.
 
 **The DEV mark.** A game state the console touched says so for good: a flag in the state, a
-**DEV** badge in a corner of the game and on the save card. A quick start counts as touched.
+**DEV** badge in a corner of the game and on the save card. A quick start counts as touched
+from its first autosave on. A touched game autosaves into a slot of its own (`autosave-dev`),
+never over the player's autosave: testing on the deployed game must not cost a real playthrough.
 
 **Looks.** Outside the skin: one plain dark panel, a monospaced face at a fixed size, no
 tokens from the bible, not scaled by the UI scale, English only. It must never pass for part
