@@ -22,7 +22,9 @@ place it is implemented.
   from (one glossary source); **lock and pin**: does resting on a tooltip lock it (it stops
   being replaced by other triggers but still closes on leaving) and after how long, and how
   pinning is shown and reached without a click on the trigger (a pin control, its dwell ring,
-  touch). The three games share one answer (`CHANGELOG.md`, U11 lock and pin).
+  touch), and which tooltips have it at all (only those with a link or a glossary entry to
+  go to; a plain note just shows and goes). The three games share one answer (`CHANGELOG.md`,
+  U11 lock and pin).
 - **Undo and confirmation**: what can be undone, how long, and what is confirmed instead.
 - **Selection model**: single, multi, how selection is shown, what clears it.
 - **Empty, loading, error states**: what the player sees and can do.

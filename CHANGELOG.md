@@ -3,6 +3,16 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.7.2 — 2026-12-12
+
+- U11 *Tooltips* (07), from northward (2026-12-12): **the pin only where there is somewhere to
+  go**. The pin, its dwell ring, the lock and pinning belong to tooltips that hold something to
+  click: a link in their text or a way into the glossary. A plain note (an estimate, a button's
+  hint) has no pin, does not lock on rest, a click on its trigger only shows it at once, and it
+  goes on leaving. A followed link still pins, with the levels under it. Built the same day in
+  northward, rpg-engine and drd-game (drd-game has no glossary yet, so there only tooltips with
+  a link in the text have the pin).
+
 ## 0.7.1 — 2026-12-11
 
 - U29, `process/dev-console.md`: a game the console touched autosaves into its own slot
