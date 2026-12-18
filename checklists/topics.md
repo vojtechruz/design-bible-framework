@@ -70,6 +70,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] U28 Motion budget: one decoding loop per screen, clip size cap, quality setting and target devices, reduced-motion fallbacks, still-to-video join (09)
 - [ ] U29 Developer console: on in development and by `?dev=1`; quick start `/dev`, Backquote panel, `window.gameDev`; core command names; DEV mark on touched games and saves; the game's own commands (08, process/dev-console.md)
 - [ ] U30 Equipment slots: which slots, one item each and the swap rule, slot rules, creation fills free slots, tiles with dashed empty slots and `slot` ghost icons, where wearing happens, content check (06, 04)
+- [ ] U31 Ammunition: stack or loaded weapon, reload cost, fights begin loaded, missed rounds recovered or spent, firing order, enemies count or not, where the count shows, empty weapon hidden or dimmed, packs and pieces, creation warning and content check (06)
 
 ## Audio
 

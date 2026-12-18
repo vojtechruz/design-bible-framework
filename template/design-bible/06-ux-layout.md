@@ -24,6 +24,14 @@ propagation candidate or a documented exception.
   empty slot as a dashed frame with its name and a ghost icon from 04's `slot` family); where
   wearing and putting away happen (creation, the sheet, never in combat?) and by which input;
   how content that breaks the rule is reported.
+- **Ammunition** (0.9.0, U31): whether ranged weapons count what they fire; whether a weapon
+  shoots from the carried stack (a bow) or holds rounds and must be reloaded (a revolver), what
+  a reload costs in combat and whether fights begin loaded; which missed rounds are picked up
+  after a won fight and which are spent; the order rounds of one type are fired in (plain
+  arrows before silver); whether enemies count; where the count is shown (the attack, the fight
+  log, the sheet's slot tile); whether an empty weapon leaves the list or stays dimmed with
+  why; how rounds are sold (packs) and listed in kits (pieces); the warning at creation and the
+  content check for a weapon with nothing to fire.
 - **Density**: comfortable vs compact, and whether the player can choose.
 - **Persistence**: what layout state survives (open panels, scroll positions, column widths).
 

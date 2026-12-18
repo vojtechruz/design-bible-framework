@@ -3,6 +3,16 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.9.0 — 2026-12-18
+
+- U31 *Ammunition* (06), from drd-game (A18, 2026-12-09: arrows, bolts and sling stones
+  bought by tens, one per shot, missed ones picked up after a won fight, silver fired after
+  plain, enemies shoot without counting, a warning at creation), adopted by rpg-engine
+  (2026-12-18), which added weapons that hold rounds: a revolver shoots from its six, reloading
+  in combat costs the turn and every fight begins loaded. Which rounds come back is per round
+  (an arrow yes, a bullet no). The two games answer the empty weapon differently: drd-game
+  drops shooting from the choice, rpg-engine keeps the attack dimmed with why.
+
 ## 0.8.0 — 2026-12-18
 
 Rule elements in pictures and equipment in slots, from drd-game and rpg-engine, which built
