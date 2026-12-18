@@ -21,6 +21,15 @@ listed under `asset_types` as well.
 - **Shipped files** (0.4.0): the format and pixel size the game actually loads per type, as
   opposed to the generation size; whether the generator's master is committed or only the
   record that can regenerate it; what the game shows when a declared file is missing.
+- **Focus scenes** (0.8.0, V29): whether rule elements get a painting of the element at work
+  that takes the portrait's place on a stage while the element is in focus (`ability_scene` for
+  attributes, skills or spells, `item_scene` for items); which elements have one and which fall
+  back to the small picture; the figure rule that lets one picture serve every character (seen
+  from behind, face hidden); the quiet corner for the medallion; the order icon first, then the
+  scene with the icon as its reference.
+- **Location marks** (0.8.0, V30): whether the marks on a location painting are drawn glyphs
+  (04) or painted objects (`hotspot_mark`), one per kind of mark; how a set is kept matching;
+  which states the UI shows over one picture (spent, glimpsed) instead of extra pictures.
 - **Motion types** (0.5.0): which of `location_ambience` (shader recipe over the untouched
   still), `location_loop` (image-to-video living painting), `location_settle` (one-shot clip
   ending on the still), `location_layers` (parallax planes) and `depth_map` the game uses, on

@@ -35,6 +35,8 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] V26 Scene paintings behind panel screens: which screens, quiet region, pools (03, 06)
 - [ ] V27 Living stills: which motion kinds (ambience, loop, settle, layers, depth map) on which stills and screens (03, 09)
 - [ ] V28 UI scale: design resolution, scalable unit, curve with floor and ceiling, player override (05)
+- [ ] V29 Focus scenes: a rule element at work (`ability_scene`, `item_scene`) on the stage while in focus; figure rule, quiet corner, icon first (03)
+- [ ] V30 Location marks: drawn glyphs or painted objects (`hotspot_mark`), one picture per kind, states by the UI (03, 06)
 
 ## UX
 
@@ -67,6 +69,7 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] U27 Motion language (09)
 - [ ] U28 Motion budget: one decoding loop per screen, clip size cap, quality setting and target devices, reduced-motion fallbacks, still-to-video join (09)
 - [ ] U29 Developer console: on in development and by `?dev=1`; quick start `/dev`, Backquote panel, `window.gameDev`; core command names; DEV mark on touched games and saves; the game's own commands (08, process/dev-console.md)
+- [ ] U30 Equipment slots: which slots, one item each and the swap rule, slot rules, creation fills free slots, tiles with dashed empty slots and `slot` ghost icons, where wearing happens, content check (06, 04)
 
 ## Audio
 

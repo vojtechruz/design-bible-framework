@@ -92,6 +92,45 @@ scene:
   folder: assets/scenes
   name: "scene-<screen>-<subject>.webp"
 
+ability_scene:
+  purpose: a rule element at work (an attribute, a skill, a spell), shown large on a stage while its row is in focus (character creation, later a check or the spellbook)
+  inherit: location           # same medium and light as the location paintings
+  size: 1024x1024
+  aspect: "1:1"               # the portrait's frame, since it takes the portrait's place
+  background: scene
+  composition: "an anonymous figure seen from behind or the side, the face hidden, so one picture serves every character; the situation is the subject, in the middle third; one corner kept quiet for an overlay such as a portrait medallion"
+  display: in the stage's portrait frame, the portrait shrunk to a medallion in the quiet corner
+  forbid: [text, a visible face, blood or wounds unless the bible says so]
+  shipped: { format: webp, quality: 85, px: 1024 }
+  folder: assets/scenes
+  name: "scene-<element-kind>-<id>.webp"
+
+item_scene:
+  purpose: an item in use, shown large on a stage while the item is in focus (the shop of character creation, an inventory tile on the sheet)
+  inherit: ability_scene      # same figure rule, frame and quiet corner
+  size: 1024x1024
+  aspect: "1:1"
+  background: scene
+  composition: "the same anonymous figure as ability_scene, the item the sharpest and best-lit thing in the picture, doing what the rules say it does; weapons show what sets them apart, not a generic swing"
+  order: icon_first           # the item's icon or cut-out is made first and is the first reference of its scene, so both show the same object
+  forbid: [text, a visible face, blood or wounds unless the bible says so]
+  shipped: { format: webp, quality: 85, px: 1024 }
+  folder: assets/items
+  name: "scene-item-<id>.webp"
+
+hotspot_mark:
+  purpose: the marks drawn over a location painting where something can be looked at or stepped up to
+  size: 1024x1024
+  aspect: "1:1"
+  background: transparent
+  composition: "one small object in the game's medium (a plaque, a seal, a token), trimmed and centred, readable at about 50 px over a busy painting"
+  per: kind                   # one picture per kind of mark, never per state: the UI shows states (greyed when spent)
+  set_rule: "the first mark is generated, every other kind as an edit of it, so rim, size and finish match"
+  forbid: [text, a symbol that exists in the real world]
+  shipped: { format: webp, quality: 90, px: 192 }
+  folder: assets/ui
+  name: "mark-<kind>.webp"
+
 ui_frame:
   purpose: panel frames, borders, dividers, button skins
   size: 1024x1024

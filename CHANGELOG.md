@@ -3,6 +3,28 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.8.0 — 2026-12-18
+
+Rule elements in pictures and equipment in slots, from drd-game and rpg-engine, which built
+the same things a few days apart.
+
+- V29 *Focus scenes* (03), from drd-game (`spell_scene`, `item_scene`, `attribute_scene`,
+  2026-12-08 and 2026-12-09), adopted by rpg-engine (`ability_scene` 2026-12-09, `item_scene`
+  2026-12-16): a painting of the element at work takes the portrait's place on a stage while
+  the element is in focus. Default types `ability_scene` (attributes, skills, spells) and
+  `item_scene`: 1:1 like the portrait, an anonymous figure seen from behind or the side so one
+  picture serves every character, a quiet corner for the portrait medallion, and for items the
+  order icon first, then the scene with the icon as its reference.
+- V30 *Location marks* (03, 06), from rpg-engine (2026-12-16): the marks over a location
+  painting as painted objects (`hotspot_mark`) instead of drawn glyphs, one picture per kind of
+  mark, never per state; the UI greys a mark that has nothing more to give. The first mark is
+  generated and the others are edits of it, so the set matches.
+- U30 *Equipment slots* (06, 04), from drd-game (2026-12-09), adopted by rpg-engine
+  (2026-12-17): which slots, one item each, wearing a second puts the first into the pack, rules
+  between slots, creation fills free slots by itself, slots and the pack as tiles with an empty
+  slot as a dashed frame with its name and a ghost icon from the new 04 family `slot`, where
+  wearing happens, and a content check that reports kits wearing two items of one slot.
+
 ## 0.7.2 — 2026-12-12
 
 - U11 *Tooltips* (07), from northward (2026-12-12): **the pin only where there is somewhere to

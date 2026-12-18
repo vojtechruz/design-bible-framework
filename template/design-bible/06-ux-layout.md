@@ -17,6 +17,13 @@ propagation candidate or a documented exception.
 - **Responsiveness**: breakpoints; for each, what collapses, hides, stacks or moves (rails
   become drawers? side-by-side becomes tabs?). Minimum supported viewport and what happens
   below it.
+- **Equipment slots** (0.8.0, U30): whether characters wear things in slots or only carry a
+  list; which slots exist and what each takes; one item per slot and what wearing a second does
+  (the first goes to the pack); rules between slots (a two-handed weapon puts away the shield);
+  how a bought item finds its slot at creation; how slots and the pack are drawn (tiles, an
+  empty slot as a dashed frame with its name and a ghost icon from 04's `slot` family); where
+  wearing and putting away happen (creation, the sheet, never in combat?) and by which input;
+  how content that breaks the rule is reported.
 - **Density**: comfortable vs compact, and whether the player can choose.
 - **Persistence**: what layout state survives (open panels, scroll positions, column widths).
 

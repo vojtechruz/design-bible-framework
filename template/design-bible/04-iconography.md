@@ -7,7 +7,8 @@ generation is weakest here, so the rules are strict.
 ## Decide
 
 - **Families**: which icon families exist (stat, status/effect, skill/action, item category,
-  map marker, UI control) and whether they share one visual language or differ on purpose.
+  map marker, UI control, and `slot`: the ghost of an empty equipment slot, 0.8.0, U30) and
+  whether they share one visual language or differ on purpose.
 - **Grid and sizes**: design size (e.g. 64 px), display sizes, padding inside the box.
 - **Construction**: silhouette-first, stroke width or filled shapes, perspective (flat frontal
   vs 3/4), outline yes/no, maximum number of colours per icon. If icons use a different
