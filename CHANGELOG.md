@@ -3,6 +3,18 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.9.1 — 2026-12-20
+
+- `tools/generate.py`: the request carries `moderation` (new option `--moderation auto | low`,
+  default `low`, the API's less restrictive content filter), and the record keeps it with the
+  other parameters. No new topic. Tested the same day in drd-game on six subjects the filter
+  had refused (two crossbows, a flail, a trident, a fused clay ball, an archer aiming at a
+  goblin; `gpt-image-2.5-sunburst`, medium, two tries each with `auto` and with `low`): the
+  outcome was the same in both modes (the crossbows, the flail and the clay ball refused every
+  time as `illicit` or `violence`, the trident and the scene passed every time), so `low` is
+  sent because it costs nothing, not because it was shown to help; the antique-object wording
+  and plain retries (P13) stay the working answer.
+
 ## 0.9.0 — 2026-12-18
 
 - U31 *Ammunition* (06), from drd-game (A18, 2026-12-09: arrows, bolts and sling stones

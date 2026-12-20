@@ -31,6 +31,7 @@ from pathlib import Path
 
 API = "https://api.openai.com/v1/images"
 DEFAULT_MODEL = "gpt-image-2.5-sunburst"
+DEFAULT_MODERATION = "low"
 STYLE_MARKS = ("<!-- STYLE-START -->", "<!-- STYLE-END -->")
 LEGACY_MARKS = ("<!-- STYL-START -->", "<!-- STYL-END -->")
 
@@ -106,6 +107,7 @@ def main():
     p.add_argument("--size", default="1024x1024", help="1024x1024 | 1536x1024 (landscape) | 1024x1536 (portrait) | auto")
     p.add_argument("--quality", default="high", help="low | medium | high | auto")
     p.add_argument("--background", help="transparent | opaque | auto (transparent only for png/webp)")
+    p.add_argument("--moderation", default=DEFAULT_MODERATION, help="auto | low (less restrictive content filter; default low)")
     p.add_argument("--n", type=int, default=1, help="number of variants")
     p.add_argument("--force", action="store_true", help="overwrite existing files")
     p.add_argument("--no-record", action="store_true", help="do not write <out>.gen.json")
@@ -138,7 +140,7 @@ def main():
         sys.exit(f"Reference image not found: {', '.join(missing)}")
 
     params = {"model": args.model, "prompt": prompt, "size": args.size, "quality": args.quality,
-              "n": args.n, "output_format": fmt}
+              "n": args.n, "output_format": fmt, "moderation": args.moderation}
     if args.background:
         params["background"] = args.background
     endpoint = "edits" if args.ref else "generations"
