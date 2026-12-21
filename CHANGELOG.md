@@ -3,6 +3,25 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.9.2 — 2026-12-21
+
+- `tools/generate_nb.py`, a second image generator: Google Nano Banana 3 through fal.ai's queue
+  API (key `FAL_KEY` or `<Dropbox>/.secrets/fal.json`, the one `video_bakeoff.py` uses). Same
+  options, prompt assembly and `<out>.gen.json` as `generate.py`, plus `--light-file` (lighting
+  and mood text appended after everything else), `--mood-ref` (one finished picture sent last as
+  a lighting reference; the record marks each reference `role: style | mood`) and
+  `--safety-tolerance`. No new topic. Why, from drd-game (2026-12-20): the model passed every
+  subject OpenAI's filter refused (crossbows, a flail, a clay fire ball; 16 of 16) and got
+  mechanics right at the first try that had taken OpenAI several (a boot in a crossbow's
+  stirrup, both hands on the string), but it reads a style block's "low-key, one warm light"
+  loosely and paints even grey daylight. Restating the light at the end of the prompt brings
+  the mood back for scenes; text alone is unreliable (a paper border, daylight leaking in), text
+  plus a mood reference held on three scenes. Not for everything: an icon sheet came out
+  smaller, paler and wrong in detail, a location lost its warmth in every wording, and a masked
+  edit (`mask_url`) failed with HTTP 422 three times, so icons, locations and doll layers stay
+  on `generate.py`. Output is PNG at the model's own sizes (832x1248 for 2:3 at 1K, not
+  1024x1536); about USD 0.07 a picture.
+
 ## 0.9.1 — 2026-12-20
 
 - `tools/generate.py`: the request carries `moderation` (new option `--moderation auto | low`,
