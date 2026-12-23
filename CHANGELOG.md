@@ -3,6 +3,16 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.10.0 — 2026-12-23
+
+- **P16 Delivery: loading and cache** (10, with 11 *Platform*): a game that loads its pictures
+  and sounds over a network decides what the player's device keeps between visits, what is
+  fetched ahead of the screen that needs it, what a screen waits for and for how long, whether
+  it plays offline, and its size budget. New *Decide* entry and a lesson in the chapter 10
+  template, `production.delivery` in `tokens.yaml`. Origin: rpg-engine (2026-12-23), where
+  paintings arrived after their screen and a narrator's line after its text; author's request
+  to have it settled the same way in all three games.
+
 ## 0.9.2 — 2026-12-21
 
 - `tools/generate_nb.py`, a second image generator: Google Nano Banana 3 through fal.ai's queue

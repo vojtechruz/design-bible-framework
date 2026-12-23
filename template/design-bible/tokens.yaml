@@ -185,3 +185,18 @@ production:
     voice_line: assets/audio/voice
   name_pattern: "<type>-<subject>[-<variant>].png"
   audio_name_pattern: "<type>-<subject>[-<variant>].<format>"
+  # P16: how shipped pictures and sounds reach the player (10 "Delivery"). Examples, not defaults.
+  delivery:
+    kept: "<content-hash addresses served as immutable | host default | none>"
+    saves_store: "<plain address | id>"
+    ahead:
+      order: ["<current screen>", "<effects>", "<neighbouring screens>"]
+      at_once: 3
+      voice_languages: "<played language only | all>"
+      slow_connection: "<what is left out>"
+    wait:
+      screens: ["<first screen of a game>"]
+      for: ["<its painting>", "<its opening voice line>"]
+      max_ms: 6000
+    offline: "<none | service worker | downloadable chapters>"
+    budget_mb: { release: 0, first_screen: 0 }

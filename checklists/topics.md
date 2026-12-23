@@ -106,3 +106,4 @@ A new topic is added here through `process/propagation.md` and gets a changelog 
 - [ ] P13 Refusal wording per sensitive subject (weapons, wounds, documents) (10)
 - [ ] P14 Objects at decided positions: placement order and tolerance for interactive regions (10)
 - [ ] P15 Motion production: tool and model per kind, end-frame policy and prompt recipe, loop and encode post-processing, motion record and vendor licence line (10)
+- [ ] P16 Delivery: what the player's device keeps, what is fetched ahead and in what order, what a screen waits for and how long, offline or not, size budget (10, 11)

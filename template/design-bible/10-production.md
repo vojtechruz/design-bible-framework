@@ -50,6 +50,18 @@ How images get made, recorded, named, stored and accepted.
   line per vendor (terms URL and date, plan, commercial use, provenance marks recorded).
   `framework/tools/video_bakeoff.py` runs a comparison of models on the game's own stills and
   writes the records and metrics; run it before choosing a model for a new style.
+- **Delivery: loading and cache** (0.10.0): how the shipped pictures and sounds reach the player
+  of a game that loads them over a network. Decide: *what is kept* (whether a file's address
+  changes with its content so the player's device may keep it without asking again, which
+  files that covers, and what a saved game stores so it outlives a release); *what is fetched
+  ahead* (how the game knows what the next screens need, in what order and how many at a time,
+  which language's voice lines, and what is left out on a slow or metered connection); *what a
+  screen waits for* (which screens hold until a named set of files has come, the longest wait,
+  what the player sees meanwhile, and that everything else fills in without blocking); *voice
+  and picture together* (whether a spoken line may start before its recording is there, see
+  11 *Platform*); *offline* (whether the game can be played without a connection or a whole
+  chapter downloaded, or not yet); and the *size budget* per release and per first screen.
+  Ties to P12 (shipped sizes decide how much there is to fetch) and A11.
 
 ## Lessons from adopting games
 
@@ -104,6 +116,17 @@ Examples, not rules; a bible decides its own answers.
   the cost of a loop seam (xfade) and, outdoors, invented objects. Wan 3.0 over-animated and
   shifted contrast, MiniMax H3 softened the strokes, Luma reframed. Every clip darkened by 2
   to 3 luma levels, so the poster must come from the encoded clip, not from the still.
+- **Loading and cache** (rpg-engine, 2026-12-23, 695 files, 92 MB): the host's default told
+  browsers to ask about every file on every use, so a returning player on a slow line waited on
+  each painting again. A build step that copies each file to an address with its content hash,
+  served as immutable, fixed that without renaming a single source file; the plain address
+  stays as a fallback and is what a save keeps. Fetching ahead needs no hand-kept lists when the
+  content is data: walking the loaded scenario for anything that names a picture or a sound
+  gave the place, the people and fights met there and the neighbouring places. Holding only the
+  first screen of a game (its painting and the opening voice line, six seconds at most) was
+  enough; fetching a whole scenario up front would have been tens of megabytes nobody may see.
+  A service worker was left for later. A preview browser with its cache switched off cannot
+  show whether the cache works: check the response headers instead.
 
 ## Prose
 
@@ -112,6 +135,7 @@ Examples, not rules; a bible decides its own answers.
 ## Machine block
 
 `tokens.yaml` → `production` (tool, model, folders per asset type, name pattern),
-`asset_types.<type>.shipped` (format and size the game loads) and `production.motion` (service,
-model per kind, end-frame policy, loop method, encode preset).
+`asset_types.<type>.shipped` (format and size the game loads), `production.motion` (service,
+model per kind, end-frame policy, loop method, encode preset) and `production.delivery` (what is
+kept, fetched ahead and waited for).
 Generation record schema: `framework/process/generation-record.md`.
