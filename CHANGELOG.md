@@ -3,6 +3,37 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.10.1 — 2026-12-23
+
+- `tools/generate_nb.py`: masked edits work, with a new option `--mask` (binary PNG, white = may
+  change, black = kept; uploaded as `mask_url`, the first `--ref` is the base image, recorded with
+  `role: base | mask`). No new topic. Tested in drd-game on an enemy cut-out the same day; this
+  explains and replaces the 0.9.2 note that a masked edit "failed with HTTP 422 three times":
+  - **Cause of the 422**: the base image had an alpha channel. The same prompt and mask passed
+    at once on the picture flattened to an opaque colour (grey or RGB mask, 971x1515 or
+    832x1248, all the same); every try on the RGBA base failed, with or without
+    `background: transparent`. The error text ("Could not generate images") names no reason.
+    The script now reads PNG and WebP headers and stops before the upload when the base has
+    alpha, when the mask is not the size of the base, and when `--mask` meets
+    `--background transparent`.
+  - **A masked edit comes back opaque**, at the base's own size (no drop to 1K). With
+    `background: transparent` it is still RGB and the request cost USD 0.13 instead of 0.07.
+    Outside the mask the picture is visually the same but not pixel-exact: about 4 % of pixels
+    differ by more than 1 %, at most 15/255 once 24 px away from the mask edge, up to 91/255
+    inside that band. Draw the mask with a margin; composite onto the pristine base when
+    exactness matters.
+  - **`--background transparent` gives a true RGBA PNG**, from text alone and from an edit, with
+    partial alpha in a soft cast shadow (a lantern item: 72 % of the frame fully transparent).
+  - **Editing a cut-out goes without a mask**: the asset as the only `--ref`, no `--style-file`,
+    "change only X, keep everything else exactly as it is", `--background transparent`. Pose,
+    face, weapon and shadow held on the first try. Without `--background transparent` the model
+    paints dark streaks into the transparent area (the script warns). The result is repainted at
+    the model's size, so a 971x1515 source came back 832x1248 at 1K; `--resolution 2K` gave
+    1664x2496 for USD 0.07.
+  - So: cut-outs (enemies, items, icons) are edited unmasked and transparent; opaque pictures
+    (locations, scenes, portraits on a flat ground) can take a mask. Lesson added to the chapter
+    10 template; the skill names both routes.
+
 ## 0.10.0 — 2026-12-23
 
 - **P16 Delivery: loading and cache** (10, with 11 *Platform*): a game that loads its pictures

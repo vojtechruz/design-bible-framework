@@ -35,7 +35,9 @@ and audit why an image looks the way it does.
 generation; the script leaves them out. `notes` records rejected variants, post-processing
 done, or why this variant won. A take fixed by edits may carry `previous_take` (the prompt
 and notes of the take it replaced and why that one was rejected, nested for a longer chain),
-so the history survives without committing rejected files.
+so the history survives without committing rejected files. `tools/generate_nb.py` marks each
+entry of `refs` with a `role`: `style`, `mood`, and for a masked edit `base` (the picture being
+edited) and `mask`.
 
 ## Rules
 

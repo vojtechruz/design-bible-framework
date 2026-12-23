@@ -31,6 +31,11 @@ it as a git submodule at `docs/design-bible/framework`: `rpg-engine`, `northward
 - `tools/generate.py` is stdlib-only and must run on Windows and Linux. It reads the API key
   from `OPENAI_API_KEY` or `<Dropbox>/.secrets/openai.json`; never print or copy the key.
   `tools/generate_audio.py` is the same for sound (`STABILITY_API_KEY` or `stability.json`).
+- `tools/generate_nb.py` (Nano Banana 3 through fal.ai, `FAL_KEY` or `fal.json`) is the second
+  image generator, same rules. Its edits have two routes that do not mix: a cut-out is edited
+  without a mask and with `--background transparent`; `--mask` needs an opaque base and returns
+  an opaque picture (an RGBA base is refused with HTTP 422). The script's docstring has the
+  measured details.
 - Commit only when the author asks.
 
 ## When working inside a game that uses this framework

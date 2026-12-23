@@ -90,6 +90,16 @@ Examples, not rules; a bible decides its own answers.
   composition stay. Ask for two variants and pick; one variant often drops what the prompt did
   not repeat (handwritten labels went blank), so restate what must stay. Keep the chain of
   rejected takes and why in the record (`previous_take`).
+- **Transparency and masks in edits with `generate_nb.py`** (drd-game, 2026-12-23, an enemy
+  cut-out and an item): the model returns a true RGBA PNG with `--background transparent`, from
+  text and from an edit, soft shadow included. A cut-out is edited *without* a mask: the asset
+  as the only reference, "change only X, keep everything else exactly as it is",
+  `--background transparent`, `--resolution 2K` (at 1K the repaint is smaller than the source);
+  without the transparent setting the empty area fills with dark streaks. A masked edit
+  (`--mask`) is for opaque pictures only: a base with an alpha channel is refused with HTTP 422
+  and no reason, the result is always opaque, the area outside the mask comes back visually
+  the same but not pixel-exact, and a band of about 24 px along the mask edge is blended, so
+  draw the mask wide and composite onto the pristine base when exactness matters.
 - **Open parts of objects** (rpg-engine, 2026-12-08, a card-index cabinet, four edits): a
   pulled-out drawer, an open door, lid or hatch comes out bolted on beside the grid, at the
   wrong height, or in a perspective of its own. Name the opening it belongs to ("second row,

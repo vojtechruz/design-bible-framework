@@ -50,9 +50,20 @@ submodule). A game's bible is `docs/design-bible/` in the game repo. Everything 
 
    `python3` on Linux. `--dry-run` shows the request without cost. Key: `OPENAI_API_KEY` or
    `<Dropbox>/.secrets/openai.json`; never print it.
+   The second generator, `tools/generate_nb.py` (Google Nano Banana 3 through fal.ai, key
+   `FAL_KEY` or `<Dropbox>/.secrets/fal.json`), takes the same options plus `--light-file`,
+   `--mood-ref`, `--resolution` and `--mask`. Use it where the bible says so (subjects the
+   OpenAI filter refuses, mechanics it gets wrong) and for edits of a finished asset, below.
 6. Check the result with Read against `checklists/asset-acceptance.md`. Fix by editing the
    subject prompt and regenerating; small fixes: pass the result as first `--ref` and describe
-   only the change. After three failed rounds show what you have and ask. A refused weapon,
+   only the change. With `generate_nb.py` an edit has two routes that do not mix. A cut-out
+   (transparent enemy, item, icon): the asset as the only `--ref`, no `--style-file`, "change
+   only X, keep everything else exactly as it is", `--background transparent` (without it the
+   transparent area fills with streaks) and `--resolution 2K` (at 1K it comes back smaller than
+   the source). An opaque picture (location, scene, portrait on a flat ground): the same, or
+   `--mask <binary PNG, white = may change>` when the rest must stay; the base must have no
+   alpha channel (an RGBA base is refused with HTTP 422), the result is always opaque, and the
+   mask needs a margin of about 24 px around the change. After three failed rounds show what you have and ask. A refused weapon,
    wound or document: see template 10, "Lessons from adopting games" (antique-object register).
    Motion on a still (0.5.0): decide the kind in 03 and 09 first (shader ambience is the default,
    video only on named screens); for clips compare models on the game's stills with

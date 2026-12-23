@@ -13,6 +13,25 @@ Usage:
 Without any image it calls google/nano-banana-3, with --ref or --mood-ref google/nano-banana-3/edit
 (the images are uploaded to fal's CDN first).
 
+Changing one thing about a finished asset (an edit): no --style-file, the asset as the only --ref,
+a prompt that names the change and says "keep everything else exactly as it is".
+  generate_nb.py --prompt "Change ONLY the cloak to oxblood red. Keep everything else exactly as it is." \
+                 --ref enemy.webp --background transparent --resolution 2K --size 1024x1536 --out enemy-red.png
+  generate_nb.py --prompt "Replace the sword with a wooden club." --ref scene.png --mask mask.png --out scene-club.png
+
+--background transparent   a true RGBA PNG (soft shadows keep partial alpha), from text alone and
+              from an edit. An edit of a cut-out NEEDS it: without it the model paints dark
+              streaks into the transparent area.
+--mask        binary PNG, white = may change, black = kept, the size of the first --ref. The
+              first --ref is then the base image and must be OPAQUE: a base with an alpha
+              channel is refused by the model (HTTP 422, no reason given), so flatten a cut-out
+              on a flat colour first. The result has the base's own size and is always opaque,
+              --background transparent does nothing with a mask and doubles the price. Outside
+              the mask the picture comes back visually the same but not pixel-exact (re-encoding
+              noise, max 15/255 measured), and within about 24 px of the mask edge it is blended:
+              draw the mask with a margin, and composite onto the pristine base when exactness
+              matters. So cut-outs are edited WITHOUT a mask, opaque pictures with one.
+
 --light-file  text appended after everything else. Nano Banana follows a style block's
               lighting only loosely (it drifts to even grey daylight), so the lighting and
               mood are restated here, at the end, in the game's own words.
@@ -21,7 +40,9 @@ Without any image it calls google/nano-banana-3, with --ref or --mood-ref google
               alone is unreliable (paper borders, daylight leaking in); the two together hold.
 
 Output is PNG. At resolution 1K the picture is 1024x1024, 832x1248 (2:3) or 1248x832 (3:2),
-not the OpenAI sizes; --size takes the OpenAI names and maps them to the aspect ratio.
+not the OpenAI sizes; --size takes the OpenAI names and maps them to the aspect ratio. An edit
+without a mask is repainted at that size too, so a 971x1515 source comes back as 832x1248 at 1K:
+use --resolution 2K to keep it sharp.
 
 API key: env FAL_KEY, else <Dropbox>/.secrets/fal.json {"api_key": "<id>:<secret>"}.
 """
@@ -30,6 +51,7 @@ import datetime as dt
 import json
 import mimetypes
 import os
+import struct
 import sys
 import time
 import urllib.error
@@ -47,6 +69,31 @@ STYLE_NOTE = ("\n\nThe attached images are STYLE REFERENCES ONLY: match their vi
               "(rendering, palette, line, lighting) but do NOT copy their content.")
 MOOD_NOTE = ("\n\nThe LAST attached image is a LIGHTING AND MOOD reference only: match its darkness, "
              "light, contrast and paint handling exactly, but do NOT copy its content or composition.")
+
+
+def image_info(path):
+    """(width, height, has_alpha) of a PNG or WebP from its header; None when it cannot be read."""
+    try:
+        head = path.read_bytes()[:64]
+    except OSError:
+        return None
+    if head[:8] == b"\x89PNG\r\n\x1a\n" and head[12:16] == b"IHDR":
+        w, h = struct.unpack(">II", head[16:24])
+        alpha = head[25] in (4, 6) or (head[25] == 3 and b"tRNS" in path.read_bytes()[:4096])
+        return w, h, alpha
+    if head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+        kind = head[12:16]
+        if kind == b"VP8X":
+            w = int.from_bytes(head[24:27], "little") + 1
+            h = int.from_bytes(head[27:30], "little") + 1
+            return w, h, bool(head[20] & 0x10)
+        if kind == b"VP8L":
+            bits = int.from_bytes(head[21:25], "little")
+            return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1, bool((bits >> 28) & 1)
+        if kind == b"VP8 ":
+            w, h = struct.unpack("<HH", head[26:30])
+            return w & 0x3FFF, h & 0x3FFF, False
+    return None
 
 
 def api_key():
@@ -99,11 +146,13 @@ def main():
     p.add_argument("--out", type=Path, required=True, help="output file (.png)")
     p.add_argument("--ref", type=Path, action="append", default=[], help="style reference image (repeatable)")
     p.add_argument("--mood-ref", type=Path, help="lighting and mood reference, sent last")
+    p.add_argument("--mask", type=Path, help="binary PNG for a masked edit of the first --ref: white = may change, "
+                                             "black = kept; the base must be opaque, the result is opaque")
     p.add_argument("--style-file", type=Path, help="style block file, prepended to the subject")
     p.add_argument("--light-file", type=Path, help="lighting and mood text, appended at the very end")
     p.add_argument("--size", default="1024x1024", help="1024x1024 | 1536x1024 | 1024x1536, or an aspect ratio like 16:9")
     p.add_argument("--resolution", default="1K", help="1K | 2K | 4K (price rises with it)")
-    p.add_argument("--background", help="transparent")
+    p.add_argument("--background", help="transparent (true RGBA PNG) | opaque | auto; not with --mask")
     p.add_argument("--safety-tolerance", default="4", help='"1" (strictest) to "6"; default "4", fal\'s own default')
     p.add_argument("--n", type=int, default=1, help="number of variants")
     p.add_argument("--force", action="store_true", help="overwrite existing files")
@@ -129,13 +178,37 @@ def main():
     existing = [str(o) for o in outs if o.exists()]
     if existing and not args.force:
         sys.exit(f"File exists: {', '.join(existing)} (use --force)")
-    images = [(r, "style") for r in args.ref] + ([(args.mood_ref, "mood")] if args.mood_ref else [])
-    missing = [str(r) for r, _ in images if not r.is_file()]
+    images = [(r, "base" if args.mask and i == 0 else "style") for i, r in enumerate(args.ref)] + (
+        [(args.mood_ref, "mood")] if args.mood_ref else [])
+    missing = [str(r) for r, _ in images + ([(args.mask, "mask")] if args.mask else []) if not r.is_file()]
     if missing:
         sys.exit(f"Reference image not found: {', '.join(missing)}")
 
-    params = {"num_images": args.n, "output_format": "png", "resolution": args.resolution,
-              "aspect_ratio": ASPECT.get(args.size, args.size), "safety_tolerance": args.safety_tolerance}
+    params = {"num_images": args.n, "output_format": "png", "safety_tolerance": args.safety_tolerance}
+    if args.mask:
+        # the model keeps the base image's size, so no resolution or aspect ratio is sent
+        if not args.ref:
+            sys.exit("--mask needs the image it belongs to as the first --ref")
+        if args.background == "transparent":
+            sys.exit("--mask with --background transparent: a masked edit always comes back opaque and the "
+                     "request costs about twice as much. Edit a cut-out without a mask instead.")
+        base, mask = image_info(args.ref[0]), image_info(args.mask)
+        if args.mask.suffix.lower() != ".png":
+            sys.exit("--mask must be a PNG (binary: white = may change, black = kept)")
+        if base and base[2]:
+            sys.exit(f"{args.ref[0]} has an alpha channel: the model refuses a masked edit of a transparent base "
+                     "(HTTP 422). Flatten it on a flat colour first, or edit the cut-out without a mask and "
+                     "with --background transparent.")
+        if base and mask and base[:2] != mask[:2]:
+            sys.exit(f"Mask is {mask[0]}x{mask[1]}, the base image {base[0]}x{base[1]}: they must match")
+    else:
+        params["resolution"] = args.resolution
+        params["aspect_ratio"] = ASPECT.get(args.size, args.size)
+        if args.background != "transparent":
+            cut = [str(r) for r, _ in images if (image_info(r) or (0, 0, False))[2]]
+            if cut:
+                print(f"Warning: {', '.join(cut)} has an alpha channel and --background transparent is not set; "
+                      "an edit of a cut-out without it comes back with streaks painted into the transparent area.", file=sys.stderr)
     if args.background:
         params["background"] = args.background
     endpoint = MODEL + ("/edit" if images else "")
@@ -143,6 +216,7 @@ def main():
     if args.dry_run:
         print(json.dumps({"endpoint": endpoint, "prompt": prompt, **params,
                           "ref": [f"{role}: {r}" for r, role in images],
+                          **({"mask": str(args.mask)} if args.mask else {}),
                           "out": [str(o) for o in outs]}, ensure_ascii=False, indent=2))
         return 0
 
@@ -150,6 +224,8 @@ def main():
     body = {"prompt": prompt, **params}
     if images:
         body["image_urls"] = [upload(r, key) for r, _ in images]
+    if args.mask:
+        body["mask_url"] = upload(args.mask, key)
     start = time.time()
     job = call("POST", f"{QUEUE}/{endpoint}", key, body)
     while True:
@@ -176,7 +252,8 @@ def main():
         "light": light,
         "subject": subject,
         "prompt": prompt,
-        "refs": [{"path": str(r), "sha256": sha256(r), "role": role} for r, role in images],
+        "refs": [{"path": str(r), "sha256": sha256(r), "role": role} for r, role in images] + (
+            [{"path": str(args.mask), "sha256": sha256(args.mask), "role": "mask"}] if args.mask else []),
         "usage": result.get("usage"),
         "notes": "",
     }
