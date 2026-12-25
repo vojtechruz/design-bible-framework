@@ -27,6 +27,7 @@ Games using it: `rpg-engine`, `northward`, `drd-game` (see [adoption.md](adoptio
 | `adoption.md` | Matrix topic × game: which bible has adopted which framework topic and version. |
 | `tools/generate.py` | Image generation via OpenAI Images API, stdlib only, writes the generation record. |
 | `tools/generate_nb.py` | The second image generator: Google Nano Banana 3 through fal.ai, stdlib only, same prompt assembly and record. Adds a light block appended last (`--light-file`) and a mood reference (`--mood-ref`), which that model needs to keep a low-key style; `--background transparent` for true RGBA cut-outs and `--mask` for a masked edit of an opaque picture. |
+| `tools/ship_image.py` | From a generated master to the file the game loads: resize (never up unless asked), centre crop to another ratio, alpha trim, WebP; writes the shipped file's record with a `shipped` block (needs Pillow). |
 | `tools/generate_audio.py` | Music and sound via the Stable Audio 3 API (choice in `docs/audio-tools-analysis.md`), stdlib only: explicit seed, variants, dry run, credit balance, generation record. |
 | `tools/make_loop.py` | Turn a generated cue into a gapless loop: cut the model's fade-out, crossfade the seam inside the file, Ogg Opus out, a two-pass preview and the level at the seam (ffmpeg). |
 | `tools/cut-icon-sheet/` | Alpha threshold for transparent renders and icon sheet cutter with a record per tile (Pillow). |

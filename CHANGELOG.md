@@ -3,6 +3,20 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.10.3 — 2026-12-25
+
+- `tools/ship_image.py`: from a generated master to the file the game loads (resize, centre
+  crop to another ratio, alpha trim, WebP q85), with a record for the shipped file that adds a
+  `shipped` block to the master's record (`process/generation-record.md`). It refuses to
+  upscale: a master smaller than the target is to be generated larger. No new topic; it serves
+  *Shipped sizes and formats* (10). Why, from drd-game: Nano Banana paints 832x1248 at 1K and
+  1664x2496 at 2K where the game loads 1024x1536, the conversion had been done by hand each
+  time, and the record said nothing about it. Also measured there: a full-window painting
+  shipped at 1536 px is stretched 3.3 times on a 5120x2160 monitor (the UI scale, V28, stops at
+  1.75 but a `cover` background does not), and a 3:2 painting loses a third of its height on
+  21:9. Nano Banana at `--resolution 4K` gives 6122x2624 for `--size 21:9` and 5440x3060 for
+  `16:9`, about USD 0.145 a picture, enough for a 5120 px copy without stretching.
+
 ## 0.10.2 — 2026-12-25
 
 - Chapter 10 template, new *Decide* entry **Generation quality by type**, a refinement of

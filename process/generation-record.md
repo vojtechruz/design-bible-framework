@@ -39,6 +39,11 @@ so the history survives without committing rejected files. `tools/generate_nb.py
 entry of `refs` with a `role`: `style`, `mood`, and for a masked edit `base` (the picture being
 edited) and `mask`.
 
+A file made from a master by `tools/ship_image.py` carries the master's record plus `shipped`:
+`source` and `source_sha256` (the master), `source_size`, `crop` (box in the master, or null),
+`size`, `format`, `quality`, `resample`; `output` and `sha256` then describe the shipped file.
+Several shipped copies of one master (a small and a large one) each have their own record.
+
 ## Rules
 
 - One record per committed image. Variants that were not chosen are not committed.
