@@ -5,6 +5,13 @@ How images get made, recorded, named, stored and accepted.
 ## Decide
 
 - **Tool and model**: which generator and version; licence terms of its output; cost notes.
+- **Generation quality by type** (0.10.2): which asset types are generated at the generator's
+  higher quality setting and which at the default. Recommended start: the big paintings shown
+  across the screen (`location`, `map`, a title painting) at `high`, composed at `medium`
+  first; everything shown small or cut out (scenes on a stage, portraits, figures, items,
+  icons) at `medium`. A blanket "final assets at high once approved" tends not to be carried
+  out; a rule per type is. Quality buys rendering (finer texture, small detail), not
+  understanding of the subject: it does not fix a wrong mechanism or a wrong pose.
 - **Style block**: `style-block.md` holds the prompt text that every generation call gets via
   `--style-file`. It is derived from 01 and 02 and changes only when they do. Record the date
   of each change in its header.

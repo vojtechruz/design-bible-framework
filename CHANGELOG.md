@@ -3,6 +3,16 @@
 Each entry lists the topics added or changed. A bible records the `framework_version` it was
 built from; when it updates, every topic added since must be decided (see `adoption.md`).
 
+## 0.10.2 — 2026-12-25
+
+- Chapter 10 template, new *Decide* entry **Generation quality by type**, a refinement of
+  *Tool and model* and no new topic: which asset types get the generator's higher quality
+  setting. From drd-game, whose rule "explore at medium, final at high once approved" had been
+  followed for one picture of 758. A test there on the shipped format (WebP q85, full size):
+  two locations redone at `high` had visibly finer paint texture than at `medium`, where
+  surfaces break into coarse blotches (an edge measure up by a quarter, four times the output
+  tokens); a focus scene showed no gain. So big paintings at `high`, the rest at `medium`.
+
 ## 0.10.1 — 2026-12-23
 
 - `tools/generate_nb.py`: masked edits work, with a new option `--mask` (binary PNG, white = may
